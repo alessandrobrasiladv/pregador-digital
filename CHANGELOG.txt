@@ -1,9 +1,21 @@
-O Monitor para o Pregador Digital — Histórico de versões
+O Pregador Digital — Histórico de versões
 =======================================================
 Numeração: MAIOR.MENOR.CORREÇÃO
   MAIOR    mudança que exige atenção (formato de dados novo)
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
+
+v1.1.2 — 13/12/2026
+  * Novo nome: O Pregador Digital (título, ícone instalado, impressão, backup).
+  * Celular no padrão "barra única + botões redondos":
+    - Arquivo: título, Buscar e Configurações (dourado) numa linha; barra inferior fixa com
+      Pregações · Nova · Configurações.
+    - Editor: voltar, título, Desfazer, Configurações, ⋮ (grupo, tempo-alvo, imprimir,
+      histórico) e Pregar numa linha.
+    - Púlpito: voltar, título, microfone, cronômetro com ritmo embaixo, Configurações e ⋮
+      (A+, A−, tela ligada, tema, tela cheia, editar) numa linha.
+  * Tablet: botão "Configurações" com nome no topo do Arquivo e novo botão no Editor.
+  * Grupo selecionado sempre visível na faixa de grupos do celular.
 
 v1.1.1 — 13/12/2026
   * Púlpito no celular: topo em duas linhas (título inteiro em cima; voz, cronômetro e

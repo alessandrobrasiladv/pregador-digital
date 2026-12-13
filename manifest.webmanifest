@@ -1,6 +1,6 @@
 {
-  "name": "O Monitor para o Pregador Digital — By Alessandro Brasil",
-  "short_name": "Pregador Digital",
+  "name": "O Pregador Digital",
+  "short_name": "O Pregador Digital",
   "description": "Monitor de pregação com acompanhamento por voz, esboços por grupos, Bíblia offline e IA do Claude.",
   "lang": "pt-BR",
   "start_url": "./index.html",
@@ -45,5 +45,5 @@
     }
   ],
   "id": "./",
-  "version": "1.1.1"
+  "version": "1.1.2"
 }
