@@ -1,0 +1,25 @@
+O Monitor para o Pregador Digital — Histórico de versões
+=======================================================
+Numeração: MAIOR.MENOR.CORREÇÃO
+  MAIOR    mudança que exige atenção (formato de dados novo)
+  MENOR    novas funções, compatível com os dados existentes
+  CORREÇÃO ajustes e correções, sem função nova
+
+v1.1.0 — 13/12/2026
+  + Configurações reorganizadas em 8 seções; toda função com liga/desliga, aplicada na hora
+    (Púlpito, Citações, Voz, Tempo, Edição, IA Claude, Impressão, Backup), "Ligar/Desligar tudo"
+    por seção e "Restaurar padrões".
+  + Apontamentos bíblicos: botão no editor insere/remove o texto do versículo abaixo de cada
+    referência (linhas ↳); exibição no púlpito (desligado / gravados / automático).
+  + Impressão / PDF com o nome em diagonal como marca d'água (texto e intensidade ajustáveis).
+  + Tempo-alvo (padrão e por pregação), cronômetro com cores e indicador de ritmo.
+  + Backup: cópias automáticas diárias no aparelho (10 últimas), lembrete periódico e envio pelo
+    menu Compartilhar do Android (Google Drive, WhatsApp, e-mail).
+  + Número da versão visível no app, no backup e na folha impressa; aviso de atualização
+    (nunca recarrega durante a pregação).
+  + Botão de Configurações dentro do púlpito.
+
+v1.0.0 — 13/12/2026
+  Primeira versão: arquivo de pregações por grupos, divisão automática em pontos, Modo Púlpito
+  com duas setas, acompanhamento por voz pt-BR, barra de citações, editor com pesquisa bíblica
+  e IA do Claude (Antes/Depois, aplicar, descartar, desfazer), PWA instalável e offline.

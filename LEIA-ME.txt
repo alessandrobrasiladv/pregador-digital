@@ -1,0 +1,23 @@
+O Monitor para o Pregador Digital — By Alessandro Brasil — O Pregador
+Versão 1.1.0 (histórico completo em CHANGELOG.txt)
+=====================================================================
+Arquivos desta pasta (publique TODOS juntos, na mesma pasta do servidor HTTPS):
+  index.html               aplicativo completo (funciona sozinho)
+  manifest.webmanifest     instalação como app (PWA)
+  sw.js                    funcionamento offline
+  icon-*.png, apple-touch-icon.png   ícones
+
+Publicação gratuita em HTTPS (escolha uma):
+  1) Netlify Drop: abra app.netlify.com/drop e arraste esta pasta.
+  2) GitHub Pages: suba os arquivos num repositório e ative Settings > Pages (branch main, pasta raiz).
+  3) Cloudflare Pages: "Upload assets" e envie esta pasta.
+
+No tablet (Chrome): abra a URL https://..., menu ⋮ > "Instalar app" / "Adicionar à tela inicial".
+Na primeira vez em que tocar em "Voz desligada", permita o microfone.
+Bíblia completa offline: Configurações > Bíblia offline > Importar JSON (ex.: acf.json do repositório thiagobodruk/biblia).
+
+Atualizar para uma versão nova:
+  Substitua TODOS os arquivos no mesmo endereço (mesma pasta / mesmo repositório).
+  O app instalado no tablet detecta a nova versão e oferece "Atualizar agora"
+  (nunca recarrega durante a pregação). Esboços, configurações e Bíblia são mantidos.
+  A versão em uso aparece no rodapé dos Grupos e em Configurações.
