@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.5.1 — 13/12/2026
+  * Configurações: os subtópicos agora abrem RECOLHIDOS, como no Windows — toque no subtópico
+    para abrir ou fechar. Nova chave em Tela › Menu das Configurações: "Subtópicos recolhidos
+    ao abrir" (ligada por padrão; desligue para abrirem expandidos). A busca continua
+    mostrando os resultados abertos; atalhos para a chave da IA e para a Sincronização já
+    abrem o subtópico certo.
+
 v1.5.0 — 13/12/2026
   + Sincronização entre aparelhos (celular, tablet e outros) por um repositório PRIVADO no
     GitHub, sem servidor: grupos, pregações, exclusões e configurações — inclusive os ajustes
