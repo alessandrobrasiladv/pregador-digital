@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.1.1 — 13/12/2026
+  * Púlpito no celular: topo em duas linhas (título inteiro em cima; voz, cronômetro e
+    ferramentas embaixo), setas e margens mais estreitas, botões Anterior/Próximo menores
+    e lado a lado, barra de citações compacta.
+  * Tamanho de fonte separado para celular e tablet (o A−/A+ ajusta o da tela em uso).
+  * Botão A− volta a aparecer em telas pequenas.
+
 v1.1.0 — 13/12/2026
   + Configurações reorganizadas em 8 seções; toda função com liga/desliga, aplicada na hora
     (Púlpito, Citações, Voz, Tempo, Edição, IA Claude, Impressão, Backup), "Ligar/Desligar tudo"
