@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.6.0 — 13/12/2026
+  + Onda da voz no púlpito: enquanto o app ouve, uma faixa logo abaixo da barra superior
+    desenha uma "montanha" que corre da direita para a esquerda — sobe quando você fala e
+    desce no silêncio. Verde ouvindo; âmbar reconectando; some quando a voz é desligada.
+  + Configurações › Voz › Sinais na tela: "Onda da voz" (liga/desliga) e "A onda segue…":
+    o som do microfone (mais fiel) ou as palavras reconhecidas (gasta menos bateria).
+    Se o aparelho não deixar o reconhecimento e a onda dividirem o microfone, a onda passa
+    sozinha a seguir as palavras e lembra disso neste aparelho, sem interromper a voz.
+  * O microfone da onda é liberado ao desligar a voz, ao sair do púlpito ou ao minimizar.
+
 v1.5.1 — 13/12/2026
   * Configurações: os subtópicos agora abrem RECOLHIDOS, como no Windows — toque no subtópico
     para abrir ou fechar. Nova chave em Tela › Menu das Configurações: "Subtópicos recolhidos
