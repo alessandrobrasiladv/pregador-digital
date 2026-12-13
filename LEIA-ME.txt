@@ -1,5 +1,5 @@
 O Pregador Digital — By Alessandro Brasil — O Pregador
-Versão 1.1.3 (histórico completo em CHANGELOG.txt)
+Versão 1.2.0 (histórico completo em CHANGELOG.txt)
 =====================================================================
 Arquivos desta pasta (publique TODOS juntos, na mesma pasta do servidor HTTPS):
   index.html               aplicativo completo (funciona sozinho)

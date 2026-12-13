@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.2.0 — 13/12/2026
+  + Configurações com subtópicos: cada seção dividida em blocos com título e descrição
+    (ex.: Púlpito → Setas e destaque · Conteúdo do esboço · Controles e navegação ·
+    Aparência), contador de opções ligadas por bloco e blocos recolhíveis.
+  + Busca nas Configurações: digite "fonte", "câmera", "voz"… e aparecem as opções de todas
+    as seções, com o caminho (Seção › Subtópico).
+
 v1.1.3 — 13/12/2026
   + Configurações → Tela: "Faixa extra no topo" (0 a 120 px, atalhos 24/32/40/48/56) que desce
     o app inteiro para a câmera do celular não cobrir os botões; opção de respeitar
