@@ -5,6 +5,48 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.8.0 — 13/12/2026
+  + Dois perfis de apontamentos, distribuídos automaticamente a partir do seu texto:
+      · Bíblia — referência e versículo (linhas "↳ Rm 6:23: “…”");
+      · Retórica — o que você escreveu como orientação de entrega:
+        "Interação: …" (ou "Pergunta: …"), "Ilustração: …" (ou "Exemplo: …"),
+        "Transição: …", "Apelo: …", ou qualquer linha começando com "✦".
+    O app reconhece essas linhas no esboço enviado (colado, .txt ou Word) e as tira do
+    texto falado: elas não entram no acompanhamento por voz.
+    Regra: "Ilustração" ou "Apelo final" sozinhos na linha continuam sendo seções do
+    esboço; com dois-pontos e texto na mesma linha, viram apontamento de retórica.
+  + Púlpito: o painel de apontamentos ganhou duas abas — Bíblia (dourado) e Retórica
+    (azul; ilustração em lilás, transição em verde, apelo em rosa). Abre na aba que
+    tiver conteúdo no ponto atual; a aba que você escolher é mantida enquanto houver
+    conteúdo nela. A aba lateral fica azul quando o ponto só tem retórica.
+  + Configurações › Púlpito: "Apontamentos de retórica no púlpito" (liga/desliga).
+    Configurações › Impressão: "Apontamentos de retórica na folha" (liga/desliga).
+  + Enviar esboço: mostra quantos apontamentos bíblicos e de retórica encontrou no seu
+    texto; a organização pelo Claude preserva os dois perfis, sem criar retórica nova.
+  * Apontamentos escritos depois de uma linha em branco agora ficam no ponto anterior.
+
+v1.7.0 — 13/12/2026
+  + "Enviar esboço" substitui a antiga tela de nova pregação: um único lugar para colar o
+    texto ou escolher um arquivo Word (.docx), .txt ou .md — sem preencher mais nada.
+    O app decide sozinho como montar:
+      · esboço já organizado → pontos montados na hora, sem internet;
+      · texto corrido → o Claude organiza Introdução, pontos, Conclusão e Oração SEM
+        reescrever o seu texto (se alterar, a organização é descartada automaticamente);
+      · sem a chave da IA → divisão por parágrafos (Introdução, Desenvolvimento, Conclusão).
+    Título automático (1ª linha, nome do arquivo ou sugerido pela IA).
+  + Escolha "Com apontamentos" ou "Sem apontamentos" (o app lembra a última escolha).
+    Com apontamentos: referência em cada conceito e o versículo completo logo abaixo (↳).
+    Referências acrescentadas pela IA vêm marcadas "(sugerida)"; versículos que não puderam
+    ser conferidos na Bíblia do aparelho vêm marcados "[conferir]". Com a Bíblia completa
+    importada, o texto do versículo é trocado pelo da Bíblia do aparelho.
+  + Tela "Esboço pronto" com a lista dos pontos e os botões Pregar e Ajustar.
+  + Word: lê também a numeração automática (1., a), I.) que o Word não grava no texto.
+  + Púlpito — onde ficam os apontamentos (Configurações › Púlpito › Conteúdo do esboço):
+      · Botão lateral (padrão): aba dourada na borda direita com o número de apontamentos
+        do ponto atual; toque (ou tecla A) abre o painel, que acompanha o ponto;
+      · Rodapé: faixa recolhida no pé da tela que abre para cima;
+      · No texto: logo abaixo de cada ponto, como antes.
+
 v1.6.0 — 13/12/2026
   + Onda da voz no púlpito: enquanto o app ouve, uma faixa logo abaixo da barra superior
     desenha uma "montanha" que corre da direita para a esquerda — sobe quando você fala e
