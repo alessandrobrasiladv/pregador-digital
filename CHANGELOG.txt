@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.3.0 — 13/12/2026
+  + Configurações → Tela → Modo de tela e tamanho:
+    - Modo de tela: Automático / Celular / Tablet (força a arrumação e a fonte do púlpito).
+    - Mostra o modo em uso agora, o tamanho da tela e a fonte aplicada.
+    - Tamanho da interface: 70% a 150% (botões, menus e textos de todo o app).
+  + Ajustes por aparelho: no topo das Configurações, escolha "Os dois", "Só celular"
+    ou "Só tablet". Qualquer opção (setas, voz, fonte, barra de citações, tempo, edição…)
+    pode ter um valor só para o celular e outro só para o tablet. As opções com valor próprio
+    mostram etiquetas "Celular: …" / "Tablet: …" e o botão ↺ volta a usar o valor comum.
+    IA, Impressão, Backup e o Modo de tela valem sempre para os dois.
+  + O backup passa a levar as configurações (sem a chave da API): exporte no celular e importe
+    no tablet para ter os mesmos ajustes, inclusive os específicos de cada aparelho.
+
 v1.2.0 — 13/12/2026
   + Configurações com subtópicos: cada seção dividida em blocos com título e descrição
     (ex.: Púlpito → Setas e destaque · Conteúdo do esboço · Controles e navegação ·
