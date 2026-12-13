@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.4.0 — 13/12/2026
+  + Menu das Configurações em escada (tablet), como no Windows: cada seção mostra seus
+    subtópicos recuados, ligados por linhas; tocar num subtópico rola direto até ele e o
+    destaca. O subtópico visível fica marcado no menu enquanto você rola.
+  + Trilha no topo do conteúdo: Configurações › Seção › Subtópico.
+  + Liga/desliga em Configurações → Tela → Menu das Configurações:
+    "Menu em escada" e "Escada sempre aberta" (todas as seções abertas ou só a atual).
+
 v1.3.0 — 13/12/2026
   + Configurações → Tela → Modo de tela e tamanho:
     - Modo de tela: Automático / Celular / Tablet (força a arrumação e a fonte do púlpito).
