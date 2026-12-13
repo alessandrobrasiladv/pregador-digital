@@ -5,6 +5,23 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.5.0 — 13/12/2026
+  + Sincronização entre aparelhos (celular, tablet e outros) por um repositório PRIVADO no
+    GitHub, sem servidor: grupos, pregações, exclusões e configurações — inclusive os ajustes
+    "Só celular" e "Só tablet", que cada aparelho aplica conforme o próprio tipo.
+    Envio automático alguns segundos após cada alteração; busca ao abrir o app, ao voltar
+    para ele, ao reconectar e a cada 5 minutos; conflitos resolvidos pela alteração mais
+    recente. Lista de aparelhos conectados com tipo, versão e última sincronização.
+    Ao sair do app, o que estiver pendente é enviado na hora. Aviso discreto quando chegam
+    alterações de outro aparelho. "Sincronizar agora" no topo, na barra do celular e nos
+    menus ⋮ do Editor e do Púlpito.
+  + Identidade de cada aparelho: nome editável, tipo reconhecido (celular/tablet) e código.
+  + A escolha "Os dois / Só celular / Só tablet" nas Configurações fica gravada.
+  + Botão de nuvem no topo (tablet) e "Sincronizar" na barra inferior (celular), com
+    indicador: verde (sincronizado), âmbar (sincronizando), vermelho (erro / sem internet).
+  * Chave da API, token do GitHub, modo de tela e nome do aparelho nunca saem do aparelho
+    (nem no backup).
+
 v1.4.0 — 13/12/2026
   + Menu das Configurações em escada (tablet), como no Windows: cada seção mostra seus
     subtópicos recuados, ligados por linhas; tocar num subtópico rola direto até ele e o
