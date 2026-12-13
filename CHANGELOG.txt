@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.1.3 — 13/12/2026
+  + Configurações → Tela: "Faixa extra no topo" (0 a 120 px, atalhos 24/32/40/48/56) que desce
+    o app inteiro para a câmera do celular não cobrir os botões; opção de respeitar
+    automaticamente a área segura (câmera/entalhe) do aparelho.
+  * App instalado passa a abrir no modo normal (com a barra de status do Android visível),
+    em vez de tela cheia; a tela cheia continua disponível no menu ⋮ do púlpito.
+
 v1.1.2 — 13/12/2026
   * Novo nome: O Pregador Digital (título, ícone instalado, impressão, backup).
   * Celular no padrão "barra única + botões redondos":
