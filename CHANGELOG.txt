@@ -5,6 +5,18 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.9.1 — 13/12/2026
+  * "Baixar versões da Bíblia" dividido em três grupos de popularidade no Brasil:
+      1. Mais usadas — ARC, ACF, ARA, NAA, NVI
+      2. Também populares — NVT, NTLH, A21, KJA, NVI 2011, BKJ
+      3. Outras versões — AA, RC 1969, TB, NBV, VFL, BPT, O Livro, Ave-Maria, Pastoral,
+         Matos Soares
+  * As versões mais populares vêm marcadas com o selo dourado "★ Popular".
+  + Barra de citações do púlpito: botões de versão sempre visíveis ao lado da passagem
+    (ACF · NVI · …) para trocar na hora, e o botão "Versões" para baixar outras sem sair
+    do púlpito. Sem nenhuma Bíblia baixada, aparece "Baixar versões da Bíblia".
+  * Nome completo das versões não é mais cortado no celular.
+
 v1.9.0 — 13/12/2026
   * Organização de esboços vindos do Word/ChatGPT com UM PARÁGRAFO POR LINHA (sem linha em
     branco): cada parágrafo vira um ponto navegável; o título de seção leva o 1º parágrafo.
