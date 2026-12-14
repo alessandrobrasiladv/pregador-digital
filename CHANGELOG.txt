@@ -5,6 +5,40 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.1.0 — 13/12/2026
+  + Referência falada abre o versículo: ao dizer "João capítulo cinco, versículo catorze",
+    "primeira Coríntios capítulo treze, versículos quatro a sete" — ou uma referência que
+    está no esboço, mesmo sem "capítulo" ("Filipenses dois cinco a oito") — a passagem abre
+    sozinha na barra de citações, pronta para a leitura acompanhada. Frases comuns como
+    "João disse cinco coisas" não disparam nada. (Configurações › Voz › Inteligência do
+    acompanhamento › Abrir o versículo ao falar a referência.)
+  + Retomar onde parou: se o app fechar no meio da pregação (bateria, ligação, travamento),
+    ao abrir de novo ele oferece voltar ao mesmo ponto, com o cronômetro no mesmo tempo
+    (e correndo, se estava correndo). Recarregar a página dentro do púlpito retoma direto.
+    Sair pelo botão Voltar encerra normalmente. (Configurações › Tempo › Retomar onde parou.)
+
+v2.0.0 — 13/12/2026
+  + ACOMPANHAMENTO PELO SENTIDO (IA): o Claude ouve a transcrição e entende em que ponto
+    do esboço você está, mesmo quando você parafraseia, ilustra, conta histórias ou
+    improvisa — sem depender das palavras exatas. Usa o Haiku 5.5 (o mais rápido),
+    analisando a cada 6 s (ajustável: 4/6/10 s). Regras de segurança: avança 1 ponto com
+    confiança; 2–4 pontos pede mais certeza; saltos maiores e voltas exigem confirmação
+    repetida; o toque e as teclas sempre mandam. Sem internet, segue o acompanhamento
+    local. Selo "IA" ao lado do microfone (pulsa enquanto analisa; riscado sem internet).
+  + Mapa de ideias: antes de pregar, a IA lê o esboço uma vez e anota o que você
+    provavelmente vai dizer em cada ponto (sinônimos, ideias, expressões, referências
+    faladas). Fica salvo na pregação, sincroniza e reforça o acompanhamento até offline.
+  + Leitura acompanhada dos versículos: ao ler um versículo (barra de citações, painel
+    de apontamentos ou no texto), o app segue palavra por palavra, pinta de dourado o que
+    já foi lido, destaca em verde a palavra atual e rola sozinho. Enquanto você lê, a
+    tela não pula de ponto.
+  + Pontos longos: a tela desce aos poucos conforme você avança dentro do ponto (pelo que
+    foi ouvido e pelo progresso estimado pela IA); se você mexer na tela, ela respeita.
+  + Configurações › Voz › Inteligência do acompanhamento: Acompanhar pelo sentido, Mapa
+    de ideias, Leitura acompanhada, Rolar dentro de pontos longos, Modelo e Frequência.
+  * Ícone na tela do celular: nome curto "O Pregador" (o nome completo continua
+    "O Pregador Digital").
+
 v1.9.1 — 13/12/2026
   * "Baixar versões da Bíblia" dividido em três grupos de popularidade no Brasil:
       1. Mais usadas — ARC, ACF, ARA, NAA, NVI
