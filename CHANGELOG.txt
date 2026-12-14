@@ -5,6 +5,30 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.4.2 — 14/12/2026
+  * REGRA DE CONFIGURAÇÃO: OS DOIS AO MESMO TEMPO — as Configurações sempre abrem em
+    "Os dois" (celular e tablet juntos), em qualquer aparelho. Configurar em separado
+    só acontece quando você pede: link "Configurar em separado…" no painel, ou a
+    marcação "Configurar em separado" na central do computador (Configurar
+    aparelhos), ou o botão "Configurar celulares/tablets" em Aparelhos. Ao fechar, a
+    próxima abertura volta para "Os dois".
+  * Central do computador › Configurar aparelhos: "Os dois — regra padrão" em
+    destaque; "Só celular" e "Só tablet" aparecem apenas depois de marcar a opção.
+    Os cartões não ficam mais cortados à direita.
+  + BÍBLIAS NO HD (computador) — antes do primeiro download, o app pergunta onde
+    gravar: "Escolher HD e pasta" abre a janela do Windows para escolher o HD (C:, D:,
+    G:…) e a pasta; o app cria "Bíblias do Pregador" lá dentro, grava um arquivo .json
+    por versão e fica vinculado à pasta: as Bíblias que estiverem nela entram nas
+    buscas e citações (ao abrir o app e em "Ler a pasta agora"). Central › Bíblias ›
+    "Pasta das Bíblias no HD": escolher/trocar, gravar todas, ler a pasta, reconectar
+    (o navegador pede autorização de novo após reiniciar) e desvincular. Funciona no
+    Chrome e no Edge; o navegador mostra o nome da pasta, não o caminho completo.
+    A pasta escolhida vira o PADRÃO: os próximos downloads vão direto para ela, sem
+    perguntar de novo, até você trocar em Configurações › Citações › Bíblias (ou na
+    Central › Bíblias) com "Trocar HD/pasta".
+  * IA: Central › Inteligência mostra o passo a passo para criar a chave quando ela
+    ainda não foi colada.
+
 v2.4.1 — 14/12/2026
   * OPÇÃO ESCOLHIDA FICA MARCADA — em celular, tablet e computador, o botão escolhido
     fica preenchido em dourado, com ✓ e aparência de "pressionado": Recentes/A–Z/
