@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.1.1 — 13/12/2026
+  * Rolagem sem atraso: a rolagem do púlpito, da barra de citações e do painel passou a
+    usar um motor próprio, rápido (0,16 s) e que muda de alvo no meio do caminho, em vez
+    da rolagem "suave" do navegador, que enfileirava animações e atrasava.
+  * A leitura acompanhada e a rolagem já reagem ao resultado PARCIAL do reconhecimento
+    de voz (que chega antes do final da frase), não só ao resultado final.
+  * O trecho que você está pregando ou lendo fica na METADE DE CIMA da tela.
+  * A IA também considera a fala parcial e analisa a cada 4 s por padrão (opção de 3 s).
+  + Configurações › Voz › Inteligência do acompanhamento: "Velocidade da rolagem"
+    (Rápida / Instantânea / Suave) e "Altura da linha de leitura" (No alto / Metade de
+    cima / Perto do centro).
+  * Ao tocar e arrastar a tela, a rolagem automática para na hora.
+
 v2.1.0 — 13/12/2026
   + Referência falada abre o versículo: ao dizer "João capítulo cinco, versículo catorze",
     "primeira Coríntios capítulo treze, versículos quatro a sete" — ou uma referência que
