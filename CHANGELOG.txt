@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.2.0 — 14/12/2026
+  + Sair do púlpito com escolha: o botão ‹ (canto de cima) abre "Sair do púlpito", com o
+    ponto e o tempo atuais e três opções:
+      · Pausar e ir para o início — para a voz e o cronômetro; a página inicial mostra a
+        faixa "Pregação em pausa" com o botão Retomar (volta ao mesmo ponto e tempo);
+      · Encerrar pregação — finaliza, registra a data e a duração na pregação;
+      · Continuar pregando.
+    Se a pregação ainda não começou (sem voz e sem cronômetro), o ‹ sai direto.
+  + As mesmas opções no menu ⋮ do púlpito (celular).
+  * Ao retomar uma pregação pausada, o cronômetro volta a correr junto com a voz.
+  + Botão "Instalar “O Pregador”" na página inicial: aparece quando o Chrome permite instalar
+    e o app está aberto pelo navegador; um toque abre a instalação.
+
 v2.1.1 — 13/12/2026
   * Rolagem sem atraso: a rolagem do púlpito, da barra de citações e do painel passou a
     usar um motor próprio, rápido (0,16 s) e que muda de alvo no meio do caminho, em vez
