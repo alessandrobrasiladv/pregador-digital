@@ -5,6 +5,48 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.4.0 — 14/12/2026
+  + VERSÃO COMPUTADOR — Central de gestão. Em telas grandes com mouse (ou escolhendo
+    Configurações › Tela › Modo de tela › "Computador"), o app vira a central de onde
+    tudo parte, com menu lateral:
+      · Pregações — seleção em lote (mover para grupo, duplicar, exportar .txt,
+        reorganizar texto, excluir com cópia de segurança antes) e "Enviar vários
+        arquivos" (Word/TXT/MD de uma vez, com ou sem apontamentos, um por vez);
+      · Aparelhos — celulares, tablets e computadores conectados, versão e última
+        sincronização, com atalho para configurar cada tipo;
+      · Configurar aparelhos — Os dois / Só celular / Só tablet: as mudanças viajam
+        pela sincronização e valem quando o aparelho abrir o app;
+      · Bíblias — versões deste computador (baixar, padrão, remover, importar);
+      · Inteligência (IA) — situação da chave e dos modelos e consumo em tokens
+        registrado neste computador;
+      · Backup — cópia agora, baixar arquivo, restaurar, cópias guardadas;
+      · Estatísticas — esboços, pregados, pregações registradas, duração média, tempo
+        total no púlpito, por grupo e últimas pregações (data, duração, aparelho).
+    No computador o púlpito com voz fica desligado (pregue pelo tablet ou celular).
+  + "Encerrar pregação" passa a registrar cada pregação (data, duração e aparelho) no
+    histórico da pregação, que alimenta as Estatísticas.
+  * O computador aparece como "Computador" na lista de aparelhos da sincronização.
+
+v2.3.1 — 14/12/2026
+  + Fonte própria para as citações bíblicas: Configurações › Púlpito › Aparência ›
+    "Fonte própria para as citações bíblicas" (liga/desliga), com tamanho separado para
+    tablet e para celular. Vale para a barra de citações, o painel de apontamentos e os
+    versículos no texto — o esboço continua com a fonte dele. Desligado, as citações
+    acompanham a fonte do esboço, como antes.
+
+v2.3.0 — 14/12/2026
+  + Bolinha-guia na leitura dos versículos: uma bolinha verde pequena pisca na margem
+    esquerda, no início da linha onde estão as próximas palavras a ler — sempre 3 palavras
+    à frente do que você já falou (ajustável: 2, 3 ou 5), para o olho chegar antes da voz.
+    O app confirma as palavras faladas (dourado) e a bolinha segue adiante. Aparece assim
+    que o versículo abre com a voz ligada, e some ao terminar a leitura.
+  + Esmaecer o que já foi lido (opcional): em vez de pintar de dourado, o trecho lido fica
+    apagado e o que falta ler fica em destaque.
+  * A leitura não se perde quando a passagem é redesenhada (troca de ajuste, painel
+    reaberto): continua da mesma palavra por até 3 minutos.
+  + Configurações › Voz › Inteligência do acompanhamento: "Bolinha-guia na leitura",
+    "Bolinha à frente de quantas palavras" e "Esmaecer o que já foi lido".
+
 v2.2.1 — 14/12/2026
   * Nome do ícone na tela do celular: "Pregador" (cabe inteiro, sem reticências). O nome
     completo do app continua "O Pregador Digital".
