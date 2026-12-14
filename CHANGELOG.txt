@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.2.1 — 14/12/2026
+  * Nome do ícone na tela do celular: "Pregador" (cabe inteiro, sem reticências). O nome
+    completo do app continua "O Pregador Digital".
+
 v2.2.0 — 14/12/2026
   + Sair do púlpito com escolha: o botão ‹ (canto de cima) abre "Sair do púlpito", com o
     ponto e o tempo atuais e três opções:

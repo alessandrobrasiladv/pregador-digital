@@ -1,6 +1,6 @@
 {
   "name": "O Pregador Digital",
-  "short_name": "O Pregador",
+  "short_name": "Pregador",
   "description": "Monitor de pregação com acompanhamento por voz, esboços por grupos, Bíblia offline e IA do Claude.",
   "lang": "pt-BR",
   "start_url": "./index.html",
@@ -41,5 +41,5 @@
     }
   ],
   "id": "./",
-  "version": "2.2.0"
+  "version": "2.2.1"
 }
