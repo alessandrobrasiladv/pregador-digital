@@ -5,6 +5,32 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v1.9.0 — 13/12/2026
+  * Organização de esboços vindos do Word/ChatGPT com UM PARÁGRAFO POR LINHA (sem linha em
+    branco): cada parágrafo vira um ponto navegável; o título de seção leva o 1º parágrafo.
+  * Ficha inicial "Tema: … / Abertura: … / Texto Base: … / Apoio …: … / Fecho …: …":
+    o Tema vira o título da pregação e as referências viram o ponto "Leitura bíblica".
+  * Títulos com subtítulo ("Abertura: O Retrato dos Dias Difíceis (2 Tm 3:1–5 — NVI)",
+    "Texto Base: …") ficam como título; novas seções reconhecidas: Abertura, Fecho
+    (narrativo), Apoio (cristológico…), Contexto.
+  + Notas de texto: blocos "> Nota 1 — …" com itens "> * Motivo… / O que acontece no texto…
+    / Função na pregação…" viram uma nota organizada, presa ao título da seção/ponto, na aba
+    "Bíblia e texto" do painel (perfil de texto e referências fundamentadas). Os parágrafos
+    da seção mostram os apontamentos do seu título.
+  + Editor › ⋮ › "Reorganizar o texto": aplica a organização nova a uma pregação já salva
+    (desfaz pelo Histórico).
+  + Várias versões da Bíblia no aparelho (Configurações › Citações › Bíblias):
+    "Baixar versões" com 21 traduções em português (ACF, ARC, ARA, NAA, NVI, NVI 2011,
+    NVT, NTLH, A21, AA, RC 1969, KJA, BKJ, TB, NBV, VFL, BPT, O Livro, Ave-Maria, Pastoral,
+    Matos Soares), cerca de 4 MB cada, com barra de progresso; escolha da versão padrão;
+    remover. Funcionam sem internet depois de baixadas.
+  + A versão indicada no esboço — "João 5:1–9 (NVI)", "(… — NVI)" — é usada nos
+    apontamentos e na barra de citações, se estiver baixada.
+  + Barra de citações do púlpito: botões para alternar a versão da passagem aberta.
+  * NVI e semelhantes: versículos omitidos (ex.: Jo 5:4) são realinhados — sem isso,
+    Jo 5:14 mostrava o v. 15. Versões com versículos agrupados vêm sinalizadas.
+  * A Bíblia importada nas versões anteriores é mantida e aparece na lista.
+
 v1.8.0 — 13/12/2026
   + Dois perfis de apontamentos, distribuídos automaticamente a partir do seu texto:
       · Bíblia — referência e versículo (linhas "↳ Rm 6:23: “…”");
