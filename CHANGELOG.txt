@@ -5,6 +5,17 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.4.1 — 14/12/2026
+  * OPÇÃO ESCOLHIDA FICA MARCADA — em celular, tablet e computador, o botão escolhido
+    fica preenchido em dourado, com ✓ e aparência de "pressionado": Recentes/A–Z/
+    Pregadas, Os dois/Só celular/Só tablet, grupos de pregações, menu das
+    Configurações, menu lateral da central do computador, abas do editor, Com/Sem
+    apontamentos, faixa do topo (Sem faixa/24/32…), versões da Bíblia e abas dos
+    apontamentos. No celular, a barra de baixo marca Pregações ou Configurações
+    (enquanto o painel está aberto) e Sincronizar enquanto sincroniza.
+  * "Em uso agora" e "Este aparelho é reconhecido como" passam a mostrar
+    "Computador" na hora em que o modo é escolhido.
+
 v2.4.0 — 14/12/2026
   + VERSÃO COMPUTADOR — Central de gestão. Em telas grandes com mouse (ou escolhendo
     Configurações › Tela › Modo de tela › "Computador"), o app vira a central de onde
