@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.5.2 — 21/12/2026
+  + COMPARTILHAR À VISTA — botão verde "Compartilhar" ao lado do título da lista
+    ("Todas as pregações" ou o nome do grupo), em todos os aparelhos: abre o convite
+    do app gratuito (WhatsApp, outros aplicativos, copiar link).
+  + Símbolo de compartilhar ao lado do nome de CADA pregação (e no editor): envia a
+    pregação pelo WhatsApp (título e começo do esboço), por outros aplicativos ou
+    como arquivo .txt (esboço completo), sempre com o link do app gratuito. Se ela
+    for privada, continua privada no app — só vai a cópia para quem você escolher.
+  + Botão de compartilhar o app também no topo (computador e tablet).
+
 v2.5.1 — 21/12/2026
   * Número da versão em tamanho pequeno ao lado do nome "O Pregador Digital", no
     topo, em todos os aparelhos — para saber na hora qual versão está aberta.
