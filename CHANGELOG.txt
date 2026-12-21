@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.5.3 — 21/12/2026
+  * Tocar no logo ou no nome "O Pregador Digital", no topo, leva à página inicial:
+    "Todas as pregações", busca limpa, lista no começo (no computador, a seção
+    Pregações da Central).
+
 v2.5.2 — 21/12/2026
   + COMPARTILHAR À VISTA — botão verde "Compartilhar" ao lado do título da lista
     ("Todas as pregações" ou o nome do grupo), em todos os aparelhos: abre o convite
