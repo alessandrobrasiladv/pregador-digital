@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.5.1 — 21/12/2026
+  * Número da versão em tamanho pequeno ao lado do nome "O Pregador Digital", no
+    topo, em todos os aparelhos — para saber na hora qual versão está aberta.
+
 v2.5.0 — 20/12/2026
   + PÚBLICA OU PRIVADA — ao enviar um esboço (e no envio de vários arquivos do
     computador), o pregador escolhe obrigatoriamente: 🌐 Pública (para uso de todos,
