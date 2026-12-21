@@ -5,6 +5,25 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.5.0 — 20/12/2026
+  + PÚBLICA OU PRIVADA — ao enviar um esboço (e no envio de vários arquivos do
+    computador), o pregador escolhe obrigatoriamente: 🌐 Pública (para uso de todos,
+    com a assinatura dele) ou 🔒 Privada (uso particular). Nada vem marcado.
+  + Ícone ao lado do título em todas as telas: cartões da lista, editor e púlpito.
+    Tocar no ícone troca entre pública e privada (com confirmação). No computador,
+    "Pública / Privada" também funciona em lote nas pregações selecionadas.
+    Pregações antigas ficam como privadas.
+  + TUTORIAL "Pública × Privada" (4 telas): o evangelho foi feito para ser
+    compartilhado (Mc 16:15), a diferença entre as duas, como a pregação se
+    multiplica (2Tm 2:2) e os cuidados antes de publicar (Is 55:11). Abre sozinho na
+    primeira vez que alguém escolhe "Pública" e sempre pelo link "Entenda a
+    diferença" ou em Configurações › Compartilhar.
+  + COMPARTILHAR — nova seção em Configurações (e na Central do computador): o app é
+    gratuito; botões "Enviar pelo WhatsApp" (convite pronto com o link), "Outros
+    aplicativos" (menu de compartilhar do aparelho) e "Copiar link".
+  * A Biblioteca pública (servidor, filtro e painel de moderação) vem nas próximas
+    versões; por enquanto, "Pública" fica marcada na pregação e é sincronizada.
+
 v2.4.2 — 14/12/2026
   * REGRA DE CONFIGURAÇÃO: OS DOIS AO MESMO TEMPO — as Configurações sempre abrem em
     "Os dois" (celular e tablet juntos), em qualquer aparelho. Configurar em separado
