@@ -5,6 +5,29 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.6.0 — 21/12/2026
+  + TUTORIAL DE USO — aparece na primeira vez que o app é aberto, em 6 telas curtas:
+    boas-vindas, preparar o esboço, no púlpito, microfone de lapela, recursos e
+    compartilhar. Para concluir, o pregador marca "Li o tutorial e entendi" e toca
+    em "Começar". Fica guardado em Configurações › Tutorial (e na Central do
+    computador › Tutorial), junto com o tutorial Pública × Privada.
+  + MICROFONE DE LAPELA — tela própria explicando que a lapela capta a voz de forma
+    mais limpa e pura e deixa o acompanhamento mais assertivo, com dicas de uso e
+    TESTE DO MICROFONE: barra de volume ao vivo e o texto que o app entendeu.
+  + Abertura "Boas-vindas, Profeta!" e encerramento com 1 Samuel 7:12 (“Até aqui nos ajudou o Senhor”) e a
+    assinatura "Alessandro Brasil — Vaso nas mãos do Oleiro". "O Pregador Digital" em
+    destaque (itálico dourado) na abertura.
+  + IA À ESCOLHA, COM LIGA/DESLIGA — Configurações › Inteligência (IA):
+    "Usar inteligência artificial" liga ou desliga tudo (desligada, o app funciona
+    só pelo texto) e "Qual IA usar": Gemini (Google) — grátis, ou Claude
+    (Anthropic) — pago, mais preciso. Cada aparelho usa a própria chave (fica só
+    nele). Gemini: passo a passo da chave gratuita, botão "Testar Gemini", troca
+    automática de modelo gratuito se um não responder, acompanhamento ao vivo no
+    máximo a cada 12 s para caber na cota gratuita e aviso claro quando a cota
+    acabar. Aviso de privacidade do uso gratuito. O tutorial explica a IA opcional.
+  * "Pastor" e "Pregador" sempre com inicial maiúscula nos textos do app (convites,
+    tutoriais, Compartilhar).
+
 v2.5.3 — 21/12/2026
   * Tocar no logo ou no nome "O Pregador Digital", no topo, leva à página inicial:
     "Todas as pregações", busca limpa, lista no começo (no computador, a seção
