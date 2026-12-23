@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.8.1 — 23/12/2026
+  * Biblioteca no computador: o quadro "Moderação" aparecia duas vezes (no quadro da
+    conta e acima da busca). Agora aparece uma vez só.
+
 v2.8.0 — 23/12/2026
   * APROVAÇÃO DO ADMINISTRADOR — nenhuma pregação entra na Biblioteca sem a aprovação
     do administrador. Edição de uma pregação já aprovada também vai para a aprovação,
