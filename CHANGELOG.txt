@@ -5,11 +5,20 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.7.2 — 23/12/2026
+  * RODAPÉ DO CELULAR EM MAIS TELAS — agora aparece também na Biblioteca (com a aba
+    marcada) e no Editor; no Editor ele some enquanto o teclado está aberto e volta
+    ao fechar. No púlpito continua escondido.
+  * Botões "Nova pregação" e "Biblioteca" com nome para leitor de tela quando viram
+    só ícone.
+
 v2.7.1 — 23/12/2026
   * TOPO SEM SOBREPOSIÇÃO — em janelas mais estreitas (computador com a janela
     menor ou tablet), o nome "O Pregador Digital", a versão e os botões não ficam
     mais uns por cima dos outros: "Biblioteca" e "Nova pregação" viram só ícone e
     a busca encolhe, conforme a largura.
+  * BIBLIOTECA COM TEXTO LIMPO — marcas de formatação como ** e ## não aparecem mais
+    no resumo dos cartões nem no texto da pregação aberta.
 
 v2.7.0 — 23/12/2026
   + BIBLIOTECA PÚBLICA (servidor no ar) — botão "Biblioteca" no topo, na barra de
