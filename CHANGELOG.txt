@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.7.1 — 23/12/2026
+  * TOPO SEM SOBREPOSIÇÃO — em janelas mais estreitas (computador com a janela
+    menor ou tablet), o nome "O Pregador Digital", a versão e os botões não ficam
+    mais uns por cima dos outros: "Biblioteca" e "Nova pregação" viram só ícone e
+    a busca encolhe, conforme a largura.
+
 v2.7.0 — 23/12/2026
   + BIBLIOTECA PÚBLICA (servidor no ar) — botão "Biblioteca" no topo, na barra de
     baixo do celular e na Central do computador. Lista as pregações públicas com a
