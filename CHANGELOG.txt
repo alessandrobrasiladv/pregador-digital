@@ -5,6 +5,15 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.12.0 — 23/12/2026
+  * CONFIGURAÇÕES NO CELULAR EM PÁGINA INTEIRA — no padrão da Biblioteca: barra do app em
+    cima (com ← voltar) e o rodapé embaixo, com "Configurações" marcado. Não é mais uma
+    janela flutuante.
+  * Lista clara de assuntos (Tutorial, Compartilhar, Tela, Púlpito, Citações, Voz, Tempo,
+    Edição…), cada um com o que tem dentro; tocar abre a página do assunto e ← volta à
+    lista. A busca fica no alto da lista. "Restaurar padrões" fica no fim da lista.
+  * Tablet e computador continuam como estavam.
+
 v2.11.0 — 23/12/2026
   * "PREGADA" SÓ QUANDO O PREGADOR MARCA — abrir o púlpito não conta mais. Ao encerrar, o
     app pergunta: "Foi pregação ou treino?". Só "Foi pregação" registra a data e a duração
