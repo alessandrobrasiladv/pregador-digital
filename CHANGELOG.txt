@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.12.2 — 23/12/2026
+  * Configurações no celular: a página ocupa a largura toda (sem as faixas nas laterais) e
+    nada da tela de trás aparece por cima dela (como o cronômetro flutuante).
+  * O cronômetro e o relógio flutuantes só aparecem no púlpito.
+  * Rodapé do celular sem o botão "Sincronizar": ficam Pregações, Biblioteca, Nova e
+    Configurações. A sincronização está em Configurações › Sincronização
+    ("Sincronizar agora").
+
 v2.12.1 — 23/12/2026
   * Configurações no celular: o botão voltar do próprio aparelho, com um assunto aberto,
     volta à lista; na lista, fecha as Configurações. Tocar no rodapé com um assunto
