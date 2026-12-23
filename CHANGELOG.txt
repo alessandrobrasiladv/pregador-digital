@@ -5,6 +5,52 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.7.0 — 23/12/2026
+  + BIBLIOTECA PÚBLICA (servidor no ar) — botão "Biblioteca" no topo, na barra de
+    baixo do celular e na Central do computador. Lista as pregações públicas com a
+    assinatura de quem publicou, busca por título, assunto ou Pregador (sem acento)
+    e abre o texto completo. Ler não exige conta.
+  + ENTRAR COM GOOGLE — só para publicar ou denunciar. O e-mail não aparece para
+    ninguém; nas pregações vai a assinatura. A sessão fica só no aparelho e nunca
+    vai no backup nem na sincronização. Sair em Configurações › Compartilhar.
+  + PUBLICAR — toda pregação marcada como pública é enviada sozinha. Passa por um
+    filtro automático no servidor (linguagem imprópria, texto curto demais, links
+    em excesso): limpa, entra na hora; suspeita, fica "Em análise" para o administrador.
+  + EDIÇÃO DE PREGAÇÃO JÁ PUBLICADA — editou, a pregação mostra "Alterações a enviar"
+    e é atualizada na Biblioteca (passa de novo pelo filtro). Tornar privada ou
+    excluir tira da Biblioteca.
+  + USAR ESTA PREGAÇÃO — traz uma cópia privada para as suas pregações. Se o Pregador
+    acrescentar conteúdo e publicar, a versão sai com a assinatura DELE e com a
+    REMISSÃO à original ("Versão editada · baseada em “título” — assinatura", com
+    botão "Ver a original"). Cópia sem mudanças não é publicada. A remissão é
+    gravada pelo servidor e não se perde nem se a original for excluída.
+    O aviso ("sai com a sua assinatura e a remissão; cópia sem mudanças não é
+    publicada") aparece UMA vez só, ao gravar a primeira alteração.
+  + AVISO AO AUTOR DA ORIGINAL — quando alguém publica uma versão editada da sua
+    pregação, o app dele avisa: mensagem na tela, número vermelho no botão
+    Biblioteca (topo, barra de baixo e Central do computador) e, ao abrir a
+    Biblioteca, o quadro "Sua pregação ganhou uma versão editada" com link para a
+    versão. O aviso some assim que o Pastor o vê e faz qualquer comando (toca na
+    versão, em outro botão ou sai da página); se ele não abrir a Biblioteca, o aviso
+    aparece em 2 dias distintos e some no 3º dia. A original recebe o selo "N versões
+    editadas a partir desta", lista as versões (clicáveis) abaixo do texto, e no
+    editor aparece "Na Biblioteca · N versões editadas".
+  + A remissão fica discreta, abaixo do texto, e é clicável: leva à original.
+  + VER O QUE MUDOU — na versão editada, link discreto abaixo da remissão: mostra o
+    texto da versão com o que foi ACRESCENTADO realçado em verde e o que foi
+    RETIRADO riscado, com a contagem de palavras.
+  + HISTÓRICO — Configurações › Compartilhar › "Versões das minhas pregações": lista
+    permanente das versões editadas das suas pregações (o aviso some; a lista fica).
+  + DENUNCIAR — com login; 3 denúncias tiram a pregação do ar até a revisão.
+  + SITUAÇÃO NO EDITOR — "Na Biblioteca", "Em análise: motivo", "Alterações a
+    enviar", "Entre com Google para publicar" ou "Falta a sua assinatura"; ponto
+    colorido ao lado de "Pública" nos cartões.
+  + ASSINATURA DO PREGADOR — Configurações › Compartilhar › Minha assinatura: só o
+    nome é obrigatório; título (lista ou "Outro"), frase, ministério, igreja e
+    cidade são opcionais, com prévia ao vivo. Nova tela no tutorial Pública × Privada:
+    "Como vai sair a sua assinatura".
+  * O texto original de cada pregação enviada é guardado como foi enviado.
+
 v2.6.0 — 21/12/2026
   + TUTORIAL DE USO — aparece na primeira vez que o app é aberto, em 6 telas curtas:
     boas-vindas, preparar o esboço, no púlpito, microfone de lapela, recursos e
