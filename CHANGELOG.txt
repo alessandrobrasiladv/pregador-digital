@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.8.2 — 23/12/2026
+  * Biblioteca: botão "Limpar" ao lado de "Explorar por". Aparece quando uma lista
+    (Tema, Ocasião, Livro ou Pregador) está aberta ou há busca, filtro ou ordenação;
+    um toque fecha a lista e volta a Biblioteca ao início.
+
 v2.8.1 — 23/12/2026
   * Biblioteca no computador: o quadro "Moderação" aparecia duas vezes (no quadro da
     conta e acima da busca). Agora aparece uma vez só.
