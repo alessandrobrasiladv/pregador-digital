@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.12.5 — 23/12/2026
+  * As novas tentativas automáticas (10 s, 30 s e 90 s) recomeçam sempre que o App volta
+    para a tela ou a internet volta, mesmo que as três anteriores tenham falhado.
+
 v2.12.4 — 23/12/2026
   * Sincronização automática ao abrir o App, também quando ele volta do segundo plano
     (antes só sincronizava se tivesse ficado mais de 15 segundos fora).
