@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.7.3 — 23/12/2026
+  * Rodapé do Editor: o app percebe o teclado aberto também nos celulares em que a
+    janela inteira encolhe junto com o teclado (alguns Android).
+
 v2.7.2 — 23/12/2026
   * RODAPÉ DO CELULAR EM MAIS TELAS — agora aparece também na Biblioteca (com a aba
     marcada) e no Editor; no Editor ele some enquanto o teclado está aberto e volta
