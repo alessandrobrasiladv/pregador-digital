@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.10.0 — 23/12/2026
+  * AGRADECER (joinha) — na pregação aberta da Biblioteca, o botão "Agradecer" dá um joinha
+    ao Pregador (um por conta; tocar de novo tira; ninguém agradece a própria pregação).
+    A contagem aparece nos cartões; nova ordem "Mais agradecidas". O autor vê no editor
+    "Na Biblioteca · N agradecimentos" e recebe um aviso discreto quando chegam novos.
+  * PÁGINA DO PREGADOR — ao tocar na assinatura, a Biblioteca mostra no topo a assinatura
+    completa, quantas pregações ele tem na Biblioteca e quantos agradecimentos recebeu.
+  * QR CODE — Compartilhar › "Mostrar QR code": o outro Pregador aponta a câmera e abre o
+    app para instalar. Funciona sem internet.
+
 v2.9.1 — 23/12/2026
   * Panorama: os números aparecem no formato comum (o 1 não parece mais um "I") e o
     país aparece em português ("Brasil").
