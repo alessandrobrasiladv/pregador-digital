@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.9.1 — 23/12/2026
+  * Panorama: os números aparecem no formato comum (o 1 não parece mais um "I") e o
+    país aparece em português ("Brasil").
+  * Política de Privacidade atualizada: explica as estatísticas anônimas (o número
+    aleatório do aparelho, o serviço de geolocalização e a opção de desligar).
+
 v2.9.0 — 23/12/2026
   * PANORAMA DO APP (Moderação › Panorama e avisos, só para o administrador) — instalações,
     aparelhos que usaram o app e Bíblias baixadas, em 7 dias, 30 dias, 90 dias ou 1 ano,
