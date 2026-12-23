@@ -5,6 +5,45 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.8.0 — 23/12/2026
+  * APROVAÇÃO DO ADMINISTRADOR — nenhuma pregação entra na Biblioteca sem a aprovação
+    do administrador. Edição de uma pregação já aprovada também vai para a aprovação,
+    e a versão aprovada continua na Biblioteca enquanto isso. O Pregador vê no editor:
+    "Aguardando aprovação", "Edição aguardando aprovação" ou "Recusada: motivo" (corrigiu,
+    ela volta para a aprovação), e recebe um aviso quando a pregação é aprovada ou recusada.
+  * MODERAÇÃO (só para o administrador) — fila com as novas, as edições (com o que mudou
+    marcado) e as denunciadas; Aprovar, Recusar, Remover e Bloquear autor. A IA do
+    administrador (Claude ou Gemini) sugere tema, ocasião, livro bíblico e resumo; ele
+    confere e aprova. Aba "Sem classificação" para as pregações que já estavam no ar.
+    Acesso: Biblioteca, Configurações › Compartilhar e, no computador, Central › Moderação.
+  * BIBLIOTECA ORGANIZADA — seções Escolhidas, Mais usadas e Recentes; "Explorar por"
+    Tema, Ocasião, Livro (Antigo e Novo Testamento) e Pregador, com a quantidade de cada;
+    ordem Recentes · Mais usadas · Mais versões. A busca encontra também tema, ocasião,
+    livro, resumo, nome do Pregador, ministério, igreja e cidade. Tocar no tema, no livro
+    ou na assinatura de um cartão mostra as pregações daquele tema, livro ou Pregador.
+  * CRONÔMETRO — regressivo por padrão (mostra o tempo que falta; ao zerar, continua em
+    vermelho com +01:20), ou progressivo. Cronômetro e relógio podem ficar fixos no topo
+    ou flutuantes sobre o texto (arraste para onde quiser) e podem ser tirados em
+    Configurações › Tempo. Antes de iniciar, o botão do tempo (ou um toque longo no
+    cronômetro) lança o tempo da pregação: atalhos de 15 a 90 minutos, −5/+5 e "Definir e
+    iniciar"; ali mesmo troca regressivo/progressivo e fixo/flutuante. No celular, o
+    relógio fixo aparece ao lado do nome do grupo.
+  * FORMATOS E CORES DO FLUTUANTE (Configurações › Tempo) — Pílula, Bolinha (círculo com
+    o anel do tempo que vai se fechando), Filipeta lateral (presa na borda; arrastando,
+    ela sobe, desce e troca de lado) e Painel grande. Cores: acompanha o tema, escuro,
+    claro, dourado, verde, azul e vinho. Perto do fim ganha contorno âmbar; ao estourar,
+    contorno vermelho. Tudo pode ser arrastado com o dedo para qualquer lugar da tela.
+  * MEIO A MEIO — Bolinha meio a meio e Filipeta meio a meio: numa peça só, em cima o
+    cronômetro e embaixo a hora atual (o relógio separado e o do topo saem para não
+    repetir). Se o relógio estiver desligado, a peça mostra só o cronômetro.
+  * MEIA BOLA LATERAL — meio círculo preso na borda, só com o cronômetro ou meio a meio
+    (cronômetro em cima, hora embaixo). Filipeta e meia bola ficam na DIREITA por padrão;
+    em Configurações › Tempo escolhe direita ou esquerda, e arrastando com o dedo ela
+    troca de lado e gruda na borda mais perto. Todo flutuante ganhou um contorno fino
+    para não sumir sobre o fundo do púlpito.
+  * Rodapé do Editor: girar o aparelho com o teclado aberto não faz mais o rodapé voltar
+    por cima do teclado.
+
 v2.7.3 — 23/12/2026
   * Rodapé do Editor: o app percebe o teclado aberto também nos celulares em que a
     janela inteira encolhe junto com o teclado (alguns Android).
