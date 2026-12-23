@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.12.4 — 23/12/2026
+  * Sincronização automática ao abrir o App, também quando ele volta do segundo plano
+    (antes só sincronizava se tivesse ficado mais de 15 segundos fora).
+  * Se a sincronização automática falhar (rede instável), o App tenta de novo sozinho
+    em 10 s, 30 s e 90 s.
+
 v2.12.3 — 23/12/2026
   * Celular: quando a sincronização falha (ex.: token vencido), aparece uma bolinha vermelha
     no botão "Configurações" do rodapé, e o item "Sincronização" mostra "Erro na
