@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.10.1 — 23/12/2026
+  * Política de Privacidade: explica os agradecimentos (cada conta agradece uma vez; os
+    outros veem só o total, nunca quem agradeceu).
+
 v2.10.0 — 23/12/2026
   * AGRADECER (joinha) — na pregação aberta da Biblioteca, o botão "Agradecer" dá um joinha
     ao Pregador (um por conta; tocar de novo tira; ninguém agradece a própria pregação).
