@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.12.3 — 23/12/2026
+  * Celular: quando a sincronização falha (ex.: token vencido), aparece uma bolinha vermelha
+    no botão "Configurações" do rodapé, e o item "Sincronização" mostra "Erro na
+    sincronização". Sem erro, nada aparece.
+
 v2.12.2 — 23/12/2026
   * Configurações no celular: a página ocupa a largura toda (sem as faixas nas laterais) e
     nada da tela de trás aparece por cima dela (como o cronômetro flutuante).
