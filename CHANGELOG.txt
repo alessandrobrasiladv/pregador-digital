@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.12.1 — 23/12/2026
+  * Configurações no celular: o botão voltar do próprio aparelho, com um assunto aberto,
+    volta à lista; na lista, fecha as Configurações. Tocar no rodapé com um assunto
+    aberto leva direto à aba escolhida.
+  * Com o teclado aberto na busca das Configurações, o rodapé sai do caminho para não
+    cobrir os resultados.
+
 v2.12.0 — 23/12/2026
   * CONFIGURAÇÕES NO CELULAR EM PÁGINA INTEIRA — no padrão da Biblioteca: barra do app em
     cima (com ← voltar) e o rodapé embaixo, com "Configurações" marcado. Não é mais uma
