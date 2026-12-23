@@ -5,6 +5,20 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.9.0 — 23/12/2026
+  * PANORAMA DO APP (Moderação › Panorama e avisos, só para o administrador) — instalações,
+    aparelhos que usaram o app e Bíblias baixadas, em 7 dias, 30 dias, 90 dias ou 1 ano,
+    com barrinhas por dia; instalações por estado, cidades que mais instalaram, versões da
+    Bíblia mais baixadas e Bíblias baixadas por estado. Estado e cidade são aproximados e
+    calculados no servidor; o IP não é guardado.
+  * AVISOS NO CELULAR DO ADMINISTRADOR — ligue em Moderação › Panorama e avisos. Chega um
+    aviso quando há pregação nova ou edição aguardando aprovação e quando alguém baixa uma
+    Bíblia (com estado e cidade); aviso de nova instalação é opcional. Tocar no aviso
+    abre a Moderação.
+  * Configurações › Compartilhar › "Ajudar com estatísticas anônimas" (ligado): envia só
+    instalação, uso do dia e Bíblia baixada. Não envia pregações, nome nem e-mail.
+  * Biblioteca: o botão "Limpar" aparece também quando só a ordenação foi mudada.
+
 v2.8.2 — 23/12/2026
   * Biblioteca: botão "Limpar" ao lado de "Explorar por". Aparece quando uma lista
     (Tema, Ocasião, Livro ou Pregador) está aberta ou há busca, filtro ou ordenação;
