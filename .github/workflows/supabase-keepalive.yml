@@ -1,0 +1,21 @@
+# Mantém o projeto gratuito do Supabase acordado: uma consulta pequena por dia.
+# A chave abaixo é a "publishable" (pública): ela já vai dentro do app e só
+# alcança o que as regras de segurança (RLS) do banco permitem.
+name: Supabase — manter acordado
+on:
+  schedule:
+    - cron: '17 9 * * *'   # todo dia, 06:17 no horário de Brasília
+  workflow_dispatch: {}
+env:
+  SUPABASE_URL: https://uopzykzlzupaczciwgxo.supabase.co
+  SUPABASE_KEY: sb_publishable_1WX-9gQFpE048tt-i7Vgnw_rdND9DfZ
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Chamar ping() no banco
+        run: |
+          code=$(curl -s -o /tmp/r.txt -w '%{http_code}' -X POST "$SUPABASE_URL/rest/v1/rpc/ping" \
+            -H "apikey: $SUPABASE_KEY" -H "Content-Type: application/json" -d '{}')
+          cat /tmp/r.txt; echo; echo "HTTP $code"
+          test "$code" = "200"
