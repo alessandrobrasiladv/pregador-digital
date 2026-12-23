@@ -5,6 +5,15 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.11.0 — 23/12/2026
+  * "PREGADA" SÓ QUANDO O PREGADOR MARCA — abrir o púlpito não conta mais. Ao encerrar, o
+    app pergunta: "Foi pregação ou treino?". Só "Foi pregação" registra a data e a duração
+    e entra nas Estatísticas; treino não conta.
+  * Menu ⋮ do cartão: "Marcar como pregada…" (escolhe a data e, se quiser, a duração), para
+    pregações feitas sem o púlpito do app, e "Desmarcar a última pregação".
+  * As datas "Pregada" antigas que vinham só de abrir o púlpito foram retiradas; valem só
+    as pregações registradas. A sincronização segue a mesma regra em todos os aparelhos.
+
 v2.10.1 — 23/12/2026
   * Política de Privacidade: explica os agradecimentos (cada conta agradece uma vez; os
     outros veem só o total, nunca quem agradeceu).
