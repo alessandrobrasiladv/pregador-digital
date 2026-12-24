@@ -5,6 +5,22 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.15.0 — 23/12/2026
+  * O espaço "Bíblia" passa a se chamar "Estudos", com duas abas: Bíblia e Harpa.
+  * Bíblia: sugestões enquanto digita.
+    - Campo vazio: últimas consultas e textos mais procurados (Jo 3:16, Sl 23, Sl 91…).
+    - "jo" mostra os livros (João, Jó, Josué, Joel, Jonas); tocar no livro abre os capítulos.
+    - "sl 23" mostra "Ler Salmos 23" e os versículos com o começo do texto.
+    - Uma palavra ("graça") mostra os primeiros versículos e "Buscar em toda a Bíblia".
+    - Setas do teclado e Enter escolhem a sugestão.
+  * Harpa: hinário com as letras importadas pelo próprio Pregador (cole ou escolha um
+    arquivo .txt; cada hino começa com "Número - Título"). As letras ficam só no aparelho.
+    - Busca por número, título ou trecho; favoritos; editar, apagar e exportar (.txt).
+    - Letra grande, coro destacado e repetido depois de cada estrofe (pode desligar).
+    - Rolagem: Manual (toque ou "Próxima estrofe"), Automática (velocidade ajustável) ou
+      Ouvir o canto (o microfone acompanha a linha cantada e rola a tela). A tela não
+      apaga enquanto rola ou ouve.
+
 v2.14.0 — 23/12/2026
   * Novo espaço Bíblia: consulta e comparação das versões baixadas, sem internet.
     - Busca por referência do jeito que se fala ou escreve: "jo 3 16", "Sl 23",
