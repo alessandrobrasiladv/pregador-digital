@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.15.2 — 23/12/2026
+  * Estudos › Bíblia: botão "Lado a lado" em Comparar e em Ler capítulo (ligado de fábrica).
+    Ligado: as versões ficam em colunas — 2 no celular, até 3 no tablet e no computador.
+    Desligado: uma embaixo da outra (Comparar) ou uma versão só (Ler capítulo).
+
 v2.15.1 — 23/12/2026
   * Estudos › Bíblia › Ler capítulo: com duas ou mais versões marcadas, o capítulo aparece
     lado a lado — até 3 versões no tablet e no computador, 2 no celular.
