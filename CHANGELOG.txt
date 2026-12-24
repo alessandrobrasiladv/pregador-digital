@@ -5,6 +5,30 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.14.0 — 23/12/2026
+  * Novo espaço Bíblia: consulta e comparação das versões baixadas, sem internet.
+    - Busca por referência do jeito que se fala ou escreve: "jo 3 16", "Sl 23",
+      "1 Co 13:4-7", "romanos 8.28". Ou busca por palavra na versão de referência.
+    - Escolha sem digitar: livro, capítulo e versículo; ou "Ler o capítulo inteiro".
+    - Comparar: o mesmo trecho em até 6 versões, uma embaixo da outra no celular e lado
+      a lado no tablet e no computador. A 1ª é a referência; a seta ↑ troca a referência.
+    - Destacar diferenças: marca as palavras que mudam em relação à versão de referência.
+    - Ler capítulo, com setas de capítulo anterior e seguinte; tocar num versículo compara.
+    - Letra maior ou menor (A− A+), copiar e enviar pelo WhatsApp.
+  * Botão "Bíblia" no rodapé do celular, no alto da tela no tablet e na Central do
+    computador.
+  * Configurações › Tela › "Abrir o App em": Pregações ou Bíblia — para quem usa o App
+    só para consulta.
+
+v2.13.0 — 23/12/2026
+  * Celular: as janelas grandes (Enviar esboço, Esboço pronto, Compartilhar, Tutorial,
+    Biblioteca, Moderação, Entrar com Google e outras) abrem como página inteira, igual às
+    Configurações: barra do App em cima com a seta de voltar, rodapé embaixo, sem espaço
+    flutuante. As janelas pequenas de confirmação continuam como estavam.
+  * O botão voltar do aparelho fecha a página aberta; tocar no rodapé fecha a página e vai
+    direto para o destino.
+  * No púlpito nada muda.
+
 v2.12.5 — 23/12/2026
   * As novas tentativas automáticas (10 s, 30 s e 90 s) recomeçam sempre que o App volta
     para a tela ou a internet volta, mesmo que as três anteriores tenham falhado.
