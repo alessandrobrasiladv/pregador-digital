@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.15.1 — 23/12/2026
+  * Estudos › Bíblia › Ler capítulo: com duas ou mais versões marcadas, o capítulo aparece
+    lado a lado — até 3 versões no tablet e no computador, 2 no celular.
+  * Botão "Rolar juntas": ligado, as versões rolam juntas, versículo com versículo;
+    desligado, cada versão rola sozinha na sua coluna. Tocar num versículo abre a
+    comparação dele.
+
 v2.15.0 — 23/12/2026
   * O espaço "Bíblia" passa a se chamar "Estudos", com duas abas: Bíblia e Harpa.
   * Bíblia: sugestões enquanto digita.
