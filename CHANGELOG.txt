@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.6 — 27/12/2026
+  * Toda pregação passa pela padronização do Claude antes de entrar na Biblioteca:
+    - pregação nova E edição de pregação publicada só são aprovadas depois da reedição pelo
+      Claude; a edição à mão do administrador continua possível, mas não libera a aprovação;
+    - o histórico da Moderação diz quem fez: "Reedição pela IA do Claude" ou "Edição à mão
+      pelo administrador". (Rode o arquivo 013 no Supabase.)
+  * Padrão de organização aplicado pelo Claude (não muda o estilo do Ministro): Texto base,
+    Tema, Introdução, PARTE I/II com pontos 1., 2. e subpontos a), b), Conclusão, Oração final
+    ou Apelo; uma ideia por ponto; parágrafos curtos; títulos tirados das palavras do autor.
+  * Moderação › Reeditar publicadas: botão "Padronizar todas pelo Claude" — passa uma por vez,
+    com apontamentos e referências cruzadas; a que perder alguma referência bíblica ou vier
+    cortada não é aplicada e fica na lista para revisão. Botão "Parar" a qualquer momento.
+
 v2.17.5 — 27/12/2026
   * Quem Somos: "Filho de Pastora — o fruto não cai longe do pé."; versículos para Ministro da
     Palavra de Deus (At 6:4) e Servo (Rm 1:1); "o Ministro da Palavra merece e precisa saber
