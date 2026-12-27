@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.3 — 27/12/2026
+  * Padronização pelo Claude (lote das publicadas, fila e uma pregação só): relógio em contagem
+    regressiva, com anel dourado, o número da pregação, o título e o tempo total estimado. O
+    tempo é uma estimativa pelo tamanho do texto e pela duração real das padronizações feitas
+    neste aparelho; melhora a cada uso. Se passar do tempo, mostra "Finalizando…"; no fim,
+    "Pronto". A forma de padronizar e o texto das pregações não mudam.
+
 v2.18.2 — 27/12/2026
   * Ocasião nova: "Consagração", logo depois de "Vigília e oração". Vale na classificação e na
     aprovação (Moderação), na sugestão da IA e nos filtros e busca da Biblioteca. As pregações
