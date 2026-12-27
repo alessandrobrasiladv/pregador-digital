@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.1 — 27/12/2026
+  * Moderação › aba "Reeditar publicadas" (só no computador): lista as pregações que já estão na
+    Biblioteca e ainda não passaram pelo Claude, da mais antiga para a mais nova. Abra uma,
+    toque em "Reorganizar e editar com o Claude", confira e aplique: a pregação continua
+    publicada, a Biblioteca passa a mostrar o texto reeditado e o original do Pregador continua
+    guardado. Servidor: arquivo 011.
+
 v2.17.0 — 27/12/2026
   * Moderação › reedição pelo Claude: botão "Reorganizar e editar com o Claude" na análise de
     cada pregação. O Claude reorganiza e edita para melhor compreensão e didática, sem mudar a
