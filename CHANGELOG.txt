@@ -5,6 +5,18 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.0 — 27/12/2026
+  * Moderação › reedição pelo Claude: botão "Reorganizar e editar com o Claude" na análise de
+    cada pregação. O Claude reorganiza e edita para melhor compreensão e didática, sem mudar a
+    mensagem, a doutrina nem os versículos. Mostra o que mudou (realçado), confere se alguma
+    referência bíblica sumiu e deixa ajustar o texto à mão antes de aplicar. Só o administrador,
+    só no computador (Central › Moderação). Pregação NOVA só é aprovada depois da reedição;
+    o servidor também recusa. O texto como o Pregador enviou continua guardado. Se o Pregador
+    mudar o texto depois, a nova versão precisa ser reeditada de novo. Servidor: arquivo 010.
+  * Harpa retirada do App por completo: sai a aba Harpa de Estudos, a importação de hinos e o
+    acompanhamento do canto. Os hinos importados e os ajustes da Harpa são apagados dos
+    aparelhos ao abrir esta versão. Estudos fica só com a Bíblia.
+
 v2.16.2 — 27/12/2026
   * Ranking diário: fechado uma vez por dia à 0h (horário de Brasília), com as visitas até a
     meia-noite, e a mesma lista para todos o dia inteiro. O aparelho guarda o ranking do dia
