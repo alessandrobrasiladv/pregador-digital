@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.14 — 27/12/2026
+  * Envio com IA: a conferência dos 88% mede só o texto do Pregador, sem contar os versículos (↳) nem as
+    "Referências cruzadas". Pregações cheias de versículos deixam de perder a organização da IA.
+  * Envio com IA: versículo do Pregador que a IA mudar ou omitir volta como ele escreveu, no mesmo lugar.
+  * Lista de versões da Bíblia e sugestões da busca em Estudos: barra de rolagem fina e dourada.
+
 v2.18.13 — 27/12/2026
   * Celular e tablet: no cartão da pregação, o selo Pública/Privada e o botão de compartilhar ficam na linha
     do grupo e o título ocupa a largura toda. O total de esboços fica ao lado do título da lista.
