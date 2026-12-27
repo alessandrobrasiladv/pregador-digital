@@ -5,6 +5,21 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.4 — 27/12/2026
+  * Quem Somos: "Escolhido desde a fundação do mundo (Ef 1:4), sou Ministro da Palavra de Deus,
+    Servo, Vaso na Mão do Oleiro (Jr 18:6). Remissão pela Graça (Ef 1:7)."
+
+v2.17.3 — 27/12/2026
+  * Texto da pregação em blocos (Biblioteca e Moderação, celular e computador): cada seção
+    (Texto base, Introdução, PARTE, Conclusão, Oração final) vira um bloco com título; pontos
+    numerados em destaque, subpontos recuados, versículos (↳) discretos abaixo e as referências
+    cruzadas numa linha própria.
+  * Cabeçalho do texto com 3 formas de ler — Tópicos (blocos), Esqueleto (só títulos e pontos,
+    para revisar antes de pregar) e Texto corrido (parágrafos, sem marcadores) — e o botão
+    "Versículos sim/não". A escolha fica guardada no aparelho.
+  * Setas de rolagem: o toque perto da borda volta a acionar o botão; só a seta rola a barra.
+  * Moderação: a caixa passa a dizer "Revisada (pelo Claude ou à mão)".
+
 v2.17.2 — 27/12/2026
   * Reedição pelo Claude agora entrega as referências bíblicas completas, inseridas pelo App
     (sem IA, direto da Bíblia baixada):
