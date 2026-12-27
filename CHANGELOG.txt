@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.5 — 27/12/2026
+  * Atualização automática: o App não recarrega mais sozinho enquanto houver janela aberta,
+    esboço colado e ainda não criado, padronização em andamento, IA trabalhando, ou edição e
+    classificação não salvas. Ele espera e atualiza assim que terminar. No púlpito, continua
+    sem recarregar.
+
 v2.18.4 — 27/12/2026
   * Atualização automática: ao abrir o App e sempre que ele volta para a tela, confere a versão
     publicada; se houver nova, atualiza e recarrega sozinho — sem perguntar, nunca no meio da
