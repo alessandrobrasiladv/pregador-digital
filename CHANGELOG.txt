@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.22.0 — 27/12/2026
+  * Base para outras línguas: os textos do App ficam num dicionário; o que faltar numa língua aparece em português.
+  * Voz, números, livros da Bíblia, datas e instruções da IA saem do pacote da língua. Hoje só há o português do Brasil.
+  * Estatística: registra a língua do aparelho e a do App, sem ligação com a conta.
+  * Moderação › Panorama: quadro "Línguas dos aparelhos".
+  * Biblioteca: cada pregação guarda a própria língua; o filtro só aparece quando houver mais de uma.
+  * Política de Privacidade: item 5 cita a língua do aparelho.
+
 v2.21.1 — 27/12/2026
   * Bíblias: as fontes ficam em edição fixa, para o texto não mudar sem aviso.
   * BSB: sai o sinal solto "[’’]" do fim de 59 versículos, também em quem já baixou, sem novo download.
