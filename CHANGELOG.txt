@@ -5,10 +5,20 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.9 — 27/12/2026
+  * Moderação › Aguardando aprovação: botão "Padronizar todas da fila pelo Claude" (no
+    computador) — reedita de uma vez as pregações novas e edições que ainda não passaram pelo
+    padrão; depois você confere e aprova cada uma. Mesmas travas do lote das publicadas.
+  * Política de Privacidade: o resumo passa a citar as estatísticas de uso (item 5).
+  * "Aprender a ter uma conversa com Deus" volta à lista do padrão (arquivo 015).
+
 v2.17.8 — 27/12/2026
   * Estatísticas anônimas obrigatórias: saiu a opção "Ajudar com estatísticas anônimas" das
     Configurações; todo aparelho envia instalação, uso do dia e download de Bíblia (sem nome,
     e-mail, pregação nem IP guardado). A Política de Privacidade continua descrevendo o registro.
+  * Moderação: o aviso de pendência passa a contar também as publicadas que faltam padronizar
+    (no computador) — número na aba "Reeditar publicadas" sem precisar abri-la, no ícone da
+    Central e no aviso ao abrir o App.
 
 v2.17.7 — 27/12/2026
   * "Padronizar todas": fechar a janela (X ou Esc) agora interrompe o lote, como o botão Parar.
