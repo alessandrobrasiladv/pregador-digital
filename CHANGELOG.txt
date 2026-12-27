@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.19.2 — 27/12/2026
+  * Acentos: títulos e textos com o acento separado da letra (comuns em arquivos do Mac e do iPhone) são
+    acertados ao gravar, importar, colar e mostrar, inclusive nas pregações já guardadas. Nenhuma palavra muda.
+  * Celular: no cartão, a data aparece curta (27/12/2026), na mesma linha de pontos e referências.
+
 v2.19.1 — 27/12/2026
   * Grupos: marcar um grupo não muda mais o tamanho dos botões nem empurra a página. O grupo marcado fica com
     aparência de pressionado e a fileira rola suavemente para mostrá-lo com os vizinhos.
