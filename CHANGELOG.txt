@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.8 — 27/12/2026
+  * Troca de telas no celular sem piscar: a tela nova aparece inteira na hora, sem quadro vazio e sem
+    misturar o texto de duas telas; ao fechar as Configurações, o rodapé continua visível.
+  * Estudos: o conteúdo já vem no primeiro quadro (a última tela fica guardada no aparelho).
+  * Biblioteca: mostra na hora a última lista guardada, enquanto busca a nova. Sem internet, a lista
+    guardada continua na tela, com o aviso e o botão Tentar de novo.
+
 v2.18.7 — 27/12/2026
   * Atualização sem pisca-pisca: o App recarrega uma vez só por versão (antes, ao abrir depois de
     uma publicação, abria e recarregava de novo) e mostra uma tela parada, na cor do tema:
