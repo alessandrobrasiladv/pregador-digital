@@ -5,6 +5,28 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.16.0 — 27/12/2026 — Fase B
+  * Ranking da Biblioteca: as 100 pregações mais visitadas, aberto a todos (botão "Ranking"
+    no alto da Biblioteca e ordem "Mais visitadas"). Cada aparelho conta uma visita por dia;
+    o autor abrindo a própria pregação não conta. Os cartões mostram o total de visitas.
+  * Moderação › Panorama: Estatísticas gerais desde o início — aparelhos que instalaram,
+    ativos hoje, em 7 e em 30 dias (com percentual), instalações, aparelhos ativos, Bíblias e
+    novas contas por mês (12 meses), instalações por estado e por país com percentual, versão
+    do App em uso, Bíblias mais baixadas, números da Biblioteca e a lista de Pregadores com
+    conta (nome, igreja, cidade, data, pregações públicas e visitas; sem e-mail).
+  * Estudos › Comparar: tópico "Bíblia comentada" — referências cruzadas do versículo (até 15
+    mais votadas, OpenBible.info, CC-BY, base no Treasury of Scripture Knowledge), com o texto
+    na versão de referência; toque para abrir. E o comentário gerado pela IA (Gemini grátis
+    ou Claude) nos moldes de Bíblia comentada: Contexto, Explicação, Palavras do original,
+    Ligações com outros textos e Para a pregação; as referências do comentário são tocáveis.
+    Fica guardado no aparelho. As referências são baixadas por livro, na primeira consulta.
+  * Sincronização pela conta Google: o mesmo Pregador sincroniza computador, tablet e celular
+    entrando com a mesma conta — sem GitHub. O GitHub continua como opção avançada (quem já
+    usa continua igual). Cópia no servidor protegida por versão (um aparelho não apaga o que
+    outro gravou); botão "Apagar a cópia no servidor".
+  * Política de Privacidade atualizada: sincronização pela conta, visitas e Bíblia comentada.
+  * Servidor: arquivo 008 (ranking, estatísticas e sincronização pela conta).
+
 v2.15.6 — 27/12/2026
   * Quem Somos completo: quem está por trás do App, por que ele existe, o que é e o que não é,
     missão, visão, valores com versículos, formação do autor, a fé (1 Sm 7:12) e contato.

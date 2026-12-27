@@ -1,5 +1,5 @@
 O Pregador Digital — By Alessandro Brasil — O Pregador
-Versão 2.15.6 (histórico completo em CHANGELOG.txt)
+Versão 2.16.0 (histórico completo em CHANGELOG.txt)
 Distribuição exclusivamente gratuita: é proibido vender, revender, alugar ou cobrar por
 este app, no todo ou em parte, sem autorização escrita do autor (Termos de Uso, item 3).
 =====================================================================
@@ -8,6 +8,7 @@ Arquivos desta pasta (publique TODOS juntos, na mesma pasta do servidor HTTPS):
   manifest.webmanifest     instalação como app (PWA)
   sw.js                    funcionamento offline
   icon-*.png, apple-touch-icon.png   ícones
+  xref/00.json … 65.json   referências cruzadas da Bíblia comentada (OpenBible.info, CC-BY)
 
 Publicação gratuita em HTTPS (escolha uma):
   1) Netlify Drop: abra app.netlify.com/drop e arraste esta pasta.
