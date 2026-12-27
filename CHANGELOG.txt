@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.19.0 — 27/12/2026
+  * Biblioteca: 8 reações no lugar do "Agradecer", da mais leve à mais intensa: Gostei, Edificante, Amém, Glória
+    a Deus, Amei, Maravilhosa, Tocou meu coração e Avivou minha alma. Um toque escolhe, outro troca, a mesma
+    de novo desfaz. Uma por pessoa em cada pregação, anônima.
+  * Cartão e leitura: as 3 reações mais dadas e o total; tocar no total mostra a contagem de cada uma.
+  * Moderação › Estatísticas: total de cada reação. Os agradecimentos anteriores contam como "Gostei".
+
 v2.18.14 — 27/12/2026
   * Envio com IA: a conferência dos 88% mede só o texto do Pregador, sem contar os versículos (↳) nem as
     "Referências cruzadas". Pregações cheias de versículos deixam de perder a organização da IA.
