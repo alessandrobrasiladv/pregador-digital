@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.22.5 — 27/12/2026
+  * Pregação sempre acessível: se as pregações foram lidas, o App abre, mesmo que grupos, configurações ou cópias não tenham aberto. O púlpito funciona por completo.
+  * O que não abriu nunca é gravado nem sincronizado; o App continua tentando e, quando consegue, usa os dados reais sem recarregar a página e nunca durante a pregação.
+  * Se as pregações não abrirem e houver cópia, a tela oferece "Abrir a última cópia", só para leitura e púlpito.
+  * Tutorial, primeira vez: tocar em "Começar" sem marcar leva até a caixa "Li o tutorial" e a destaca. Uma sombra com seta, no pé da tela, mostra que há mais texto abaixo.
+  * Central › Backup: a lista de cópias mostra a data e a quantidade de pregações.
+
 v2.22.4 — 27/12/2026
   * Moderação em 4 pastas: Decidir, Publicadas, Panorama e Avisos, cada uma com as suas subpastas. Nada foi retirado: só mudou de lugar.
   * Número em cada subpasta e a soma na pasta; vermelho quando há caso grave.
