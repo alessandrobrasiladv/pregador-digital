@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.20.2 — 27/12/2026
+  * Parecer de conformidade: ofensa ou discurso de ódio, promoção de crime, difamação e exploração da fé (bênção ou
+    cura em troca de oferta) são sempre caso grave, com bloqueio, aviso imediato e ficha. Autopromoção, venda, PIX,
+    curso, dados de terceiros, campanha política e direitos autorais continuam 🟡 ou 🔴 comum.
+
 v2.20.1 — 27/12/2026
   * Moderação: caso grave. A pregação fica bloqueada e o administrador é avisado (selo vermelho, aviso ao abrir o
     App e notificação). A ficha do caso traz autor, motivo, trechos, outras pregações e denúncias.
