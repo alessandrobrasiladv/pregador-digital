@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.4 — 27/12/2026
+  * Atualização automática: ao abrir o App e sempre que ele volta para a tela, confere a versão
+    publicada; se houver nova, atualiza e recarrega sozinho — sem perguntar, nunca no meio da
+    pregação (espera sair do púlpito) e salvando antes o texto em edição. Depois aparece, uma
+    vez, "O App foi atualizado para a versão X". Saiu a janela "Nova versão disponível / Depois".
+  * Se a atualização automática falhar, aparece a faixa "Há uma versão nova do App… Atualizar
+    agora" toda vez que o App abrir, até atualizar; o botão limpa o cache antigo e recarrega
+    (esboços e configurações ficam).
+  * A conferência de versão vai sempre à rede e não enche o cache do aparelho.
+
 v2.18.3 — 27/12/2026
   * Padronização pelo Claude (lote das publicadas, fila e uma pregação só): relógio em contagem
     regressiva, com anel dourado, o número da pregação, o título e o tempo total estimado. O

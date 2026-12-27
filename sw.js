@@ -1,5 +1,5 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.18.3';
+const VERSION = 'pregador-v2.18.4';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
@@ -26,6 +26,7 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.origin !== location.origin) return;
+  if (url.pathname.endsWith('manifest.webmanifest') && url.searchParams.has('t')) return; // conferência de versão: sempre da rede, sem cache
   // Página: rede primeiro (recebe atualizações), cache como reserva offline
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(r => { const cp = r.clone(); caches.open(VERSION).then(c => c.put('./index.html', cp)); return r; }).catch(() => caches.match('./index.html')));
