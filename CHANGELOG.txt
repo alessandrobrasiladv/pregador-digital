@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.6 — 27/12/2026
+  * Contador de referências (cartão e editor): soma as passagens do texto e as dos apontamentos
+    (linhas ↳), cada passagem uma vez só.
+  * Cada versículo (↳) fica junto do parágrafo ou título que vem logo antes dele, também quando a
+    linha começa com ">". As notas ("Nota 1 — …") continuam no título.
+  * Versículo embaixo de um título sem texto não se perde mais; e o que já está escrito no ponto
+    não aparece de novo em outra versão. O texto das pregações não muda.
+
 v2.18.5 — 27/12/2026
   * Atualização automática: o App não recarrega mais sozinho enquanto houver janela aberta,
     esboço colado e ainda não criado, padronização em andamento, IA trabalhando, ou edição e
