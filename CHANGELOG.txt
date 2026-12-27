@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.20.3 — 27/12/2026
+  * Moderação › Parecer das publicadas: a lista mostra só as pendentes (sem parecer, ou editadas depois dele), e o
+    botão conta só essas. As já verificadas ficam no link "Ver as N com parecer". Ao terminar a verificação, a
+    lista e os números se atualizam na hora.
+
 v2.20.2 — 27/12/2026
   * Parecer de conformidade: ofensa ou discurso de ódio, promoção de crime, difamação e exploração da fé (bênção ou
     cura em troca de oferta) são sempre caso grave, com bloqueio, aviso imediato e ficha. Autopromoção, venda, PIX,
