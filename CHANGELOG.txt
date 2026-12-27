@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.22.4 — 27/12/2026
+  * Moderação em 4 pastas: Decidir, Publicadas, Panorama e Avisos, cada uma com as suas subpastas. Nada foi retirado: só mudou de lugar.
+  * Número em cada subpasta e a soma na pasta; vermelho quando há caso grave.
+  * Ao abrir: Decidir, se houver pendência; senão, a última subpasta usada.
+  * Panorama dividido em Resumo, Onde está, Aparelhos, Bíblias, Biblioteca e reações e Pregadores. Os dados são carregados uma vez; "Atualizar" busca de novo.
+  * Um quadro que não abre diz isso, em vez de mostrar zero. Trocar de subpasta não faz a página pular.
+
 v2.22.3 — 27/12/2026
   * Tutorial de uso: a última tela agora é "Nos ajude a construir essa Família" e explica que o App cresce por indicação, de Pregador para Pregador.
   * Tutorial: os botões ficam no mesmo lugar em todas as telas, também no tablet e no computador.
