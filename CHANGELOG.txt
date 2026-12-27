@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.19.5 — 27/12/2026
+  * Púlpito: a barra do topo tem altura e lugares fixos. A voz e o cronômetro não se sobrepõem, e nada pula ao
+    ligar ou desligar a voz nem ao iniciar o cronômetro. Sem espaço, a voz vira só o ícone; o toque diz o estado.
+  * Púlpito: a onda da voz aparece sobre a margem do texto, sem empurrar a pregação.
+  * Editor no celular: o botão Pregar aparece inteiro e o título também; Compartilhar e Configurações foram
+    para o menu ⋮.
+  * Atualização: se a internet cair no instante da troca de versão, o App continua abrindo pela cópia guardada.
+
 v2.19.4 — 27/12/2026
   * Títulos das pregações e das páginas em Crimson Pro, com o circunflexo mais centrado ("você"). O nome do App
     no cabeçalho continua em Cormorant. A letra vai dentro do App: vale sem internet.

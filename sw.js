@@ -1,5 +1,5 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.19.4';
+const VERSION = 'pregador-v2.19.5';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
@@ -10,6 +10,9 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(async keys => {
     const f = await caches.open(FONTS), old = keys.filter(k => k !== VERSION && k !== FONTS && k !== READY);
+    // se a internet caiu durante a instalação, o que faltou vem da cópia anterior: nunca apaga a única que existe
+    const now = await caches.open(VERSION);
+    for (const k of old) if (k.startsWith('pregador-v')) { try { const c = await caches.open(k); for (const u of SHELL) if (!await now.match(u)) { const r = await c.match(u); if (r) await now.put(u, r); } } catch { } }
     for (const k of old) { try { const c = await caches.open(k); for (const r of await c.keys()) if (FONT_HOST.test(r.url)) await f.put(r, await c.match(r)); } catch { } await caches.delete(k); }
   }).then(() => self.clients.claim()));
 });
