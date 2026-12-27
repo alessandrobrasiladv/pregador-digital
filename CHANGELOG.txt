@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.8 — 27/12/2026
+  * Estatísticas anônimas obrigatórias: saiu a opção "Ajudar com estatísticas anônimas" das
+    Configurações; todo aparelho envia instalação, uso do dia e download de Bíblia (sem nome,
+    e-mail, pregação nem IP guardado). A Política de Privacidade continua descrevendo o registro.
+
 v2.17.7 — 27/12/2026
   * "Padronizar todas": fechar a janela (X ou Esc) agora interrompe o lote, como o botão Parar.
   * As pregações publicadas marcadas como reeditadas antes do padrão do Claude voltam para a
