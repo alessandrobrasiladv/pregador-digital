@@ -5,6 +5,29 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.2 — 27/12/2026
+  * Reedição pelo Claude agora entrega as referências bíblicas completas, inseridas pelo App
+    (sem IA, direto da Bíblia baixada):
+    - apontamentos: o texto de cada versículo citado, na linha ↳ abaixo da referência;
+    - referências cruzadas do texto base (OpenBible.info), numa linha "Referências cruzadas:",
+      também com os apontamentos;
+    - a tela da reedição informa quantos foram acrescentados.
+  * Revisão à mão (administrador, no computador): "Revisar à mão" na tela da reedição,
+    "Editar à mão" na análise e "Editar texto" na Biblioteca; botão "Inserir apontamentos e
+    referências" no editor à mão; aviso se alguma referência sumir.
+  * Reedição: mantém o vocabulário do Pregador — não cria termos nem troca palavras dele.
+  * Editor — botões de estrutura agora marcam a linha onde está o cursor, com numeração
+    automática: "1. Ponto" vira 1., 2., 3.…; "a) Subponto" vira a), b)…; "PARTE I –" vira
+    PARTE I, II…; Introdução/Conclusão/Oração final entram como título acima da linha.
+    Desfazer volta cada marcação.
+  * Editor — novo item no menu: "Inserir referências cruzadas do texto base".
+  * Barras que rolam para o lado (botões do editor, Biblioteca, grupos, abas): seta › / ‹ e
+    esmaecimento na borda mostram que há mais opções; a roda do mouse rola para o lado.
+  * Pregações: a assinatura (autor original, ou a sua) aparece abaixo do título e entra na busca.
+  * Moderação › Estatísticas: "Provavelmente desinstalados" (aparelhos sem abrir o App há mais
+    de 30 dias) e gráfico por mês. O celular não avisa a desinstalação; é uma estimativa.
+    (Rode o arquivo 012 no Supabase.)
+
 v2.17.1 — 27/12/2026
   * Moderação › aba "Reeditar publicadas" (só no computador): lista as pregações que já estão na
     Biblioteca e ainda não passaram pelo Claude, da mais antiga para a mais nova. Abra uma,
