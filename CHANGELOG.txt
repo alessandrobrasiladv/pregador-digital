@@ -5,6 +5,27 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.0 — 27/12/2026
+  * Reedição pelo Claude: o propósito é ORGANIZAR, não reescrever — o Claude usa as frases do
+    próprio Pregador (move, divide, numera e põe títulos), sem resumir, parafrasear nem cortar;
+    intervenção pontual, com acréscimos moderados (transições, ligações, títulos)
+    no tom e no jeito de falar do autor.
+  * Medidor de substância: a tela da reedição mostra quanto das palavras do Pregador ficou e
+    quanto é palavra nova (fora títulos e versículos). Abaixo de 92% das palavras do autor, ou
+    com mais de 15% de palavras novas, aparece o alerta "O Claude mexeu na substância"; nos
+    lotes, essa pregação não é aplicada e fica para revisão.
+  * Sem YouTube: só o link do YouTube e a marca de tempo presa a ele saem do texto; o resto da
+    linha fica. A linha inteira só sai se não tiver mais nada ou se for a apresentação do
+    material ("Aqui está o esboço… disponível em:"). Falar de vídeo ou canal não apaga nada.
+    Vale ao enviar um esboço, na reedição pelo Claude, na leitura da Biblioteca e, uma única
+    vez, nas pregações do aparelho (fica no histórico: Desfazer volta). Se algo além disso
+    fosse sair, a pregação não é alterada.
+  * Cartão da pregação: assinatura completa abaixo do título — título e nome, lema, ministério,
+    igreja e cidade (de outro autor, a assinatura que veio da Biblioteca); tudo entra na busca.
+    O resumo do cartão não mostra mais ** do Markdown.
+  * Moderação: abas do mesmo tamanho, alinhadas, com ícone e contador (dourado quando há
+    pendência); "Reeditar publicadas" passa a se chamar "Padronizar publicadas".
+
 v2.17.9 — 27/12/2026
   * Moderação › Aguardando aprovação: botão "Padronizar todas da fila pelo Claude" (no
     computador) — reedita de uma vez as pregações novas e edições que ainda não passaram pelo
