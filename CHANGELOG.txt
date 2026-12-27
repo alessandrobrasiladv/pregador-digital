@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.19.3 — 27/12/2026
+  * Estatística de uso: passa a registrar o tipo do aparelho (celular, tablet ou computador), detectado pelo
+    próprio aparelho, sem ligação com a conta. A Política de Privacidade (item 5) informa esse dado.
+  * Moderação › Panorama: quadro "Aparelhos por tipo", com total, porcentagem e gráfico por mês.
+
 v2.19.2 — 27/12/2026
   * Acentos: títulos e textos com o acento separado da letra (comuns em arquivos do Mac e do iPhone) são
     acertados ao gravar, importar, colar e mostrar, inclusive nas pregações já guardadas. Nenhuma palavra muda.
