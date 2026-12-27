@@ -1,5 +1,5 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.22.1';
+const VERSION = 'pregador-v2.22.2';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;

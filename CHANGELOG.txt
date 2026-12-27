@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.22.2 — 27/12/2026
+  * Correção importante: se o aparelho falhasse ao ler as pregações na abertura, o App gravava os exemplos por cima delas. Agora ele tenta de novo, reabre o banco e, se não conseguir, não grava nada e mostra a tela "Não consegui abrir as suas pregações agora. Nada foi apagado.", com o botão "Tentar de novo".
+  * Os exemplos entram só na primeira instalação. Se faltarem só os grupos, as pregações ficam e volta o grupo Geral.
+  * A mesma proteção vale para as cópias diárias, a sincronização, o histórico do "Desfazer" e a lista de Bíblias.
+
 v2.22.1 — 27/12/2026
   * Configurações › Voz: "Português falado" (Automático, Brasil, África e Portugal).
   * No automático, aparelhos de Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau e São Tomé usam a voz de Portugal; se o aparelho não aceitar, volta sozinho ao português do Brasil.
