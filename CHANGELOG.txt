@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.12 — 27/12/2026
+  * Excluir em lote: as pregações públicas marcadas também saem da Biblioteca, como ao excluir uma só. A
+    confirmação diz quantas estão públicas.
+  * Padronização pelo Claude (uma, lote e fila) e envio de esboços "com apontamentos": os versículos entram na
+    versão que predomina nos versículos (↳) do Pregador. Se ela não estiver baixada, o App avisa e não insere;
+    no lote, a pregação fica para revisão com esse motivo.
+
 v2.18.11 — 27/12/2026
   * Pregações: a seleção em lote agora existe também no tablet e no celular. A linha "Enviar vários
     arquivos / Selecionar todas" fica sempre no lugar e as ações abrem num painel logo abaixo dela.
