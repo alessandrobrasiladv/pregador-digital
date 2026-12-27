@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.5 — 27/12/2026
+  * Quem Somos: "Filho de Pastora — o fruto não cai longe do pé."; versículos para Ministro da
+    Palavra de Deus (At 6:4) e Servo (Rm 1:1); "o Ministro da Palavra merece e precisa saber
+    quem responde do outro lado".
+  * Esqueleto: pregação sem títulos nem pontos numerados mostra o texto completo, com aviso,
+    em vez de um quadro vazio.
+
 v2.17.4 — 27/12/2026
   * Quem Somos: "Escolhido desde a fundação do mundo (Ef 1:4), sou Ministro da Palavra de Deus,
     Servo, Vaso na Mão do Oleiro (Jr 18:6), Remido pela Graça (Ef 1:7)."
