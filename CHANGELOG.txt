@@ -5,6 +5,10 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.10 — 27/12/2026
+  * Referências cruzadas: entram na versão da Bíblia que predomina nos versículos (↳) da pregação, e não
+    mais na Bíblia ativa. Se essa versão não estiver baixada no aparelho, o App avisa e não insere nada.
+
 v2.18.9 — 27/12/2026
   * Biblioteca: um toque abre uma janela só, por mais vezes que a Biblioteca tenha sido visitada; os
     botões Explorar por, filtros e Ranking também respondem uma vez por toque.
