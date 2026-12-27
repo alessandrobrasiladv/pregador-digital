@@ -5,6 +5,15 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.7 — 27/12/2026
+  * Atualização sem pisca-pisca: o App recarrega uma vez só por versão (antes, ao abrir depois de
+    uma publicação, abria e recarregava de novo) e mostra uma tela parada, na cor do tema:
+    "Atualizando O Pregador Digital…". No fim, uma vez, "Atualizado para a versão X".
+  * A versão nova é baixada antes de a tela aparecer. Se falhar ou demorar, a tela sai sozinha,
+    o App continua aberto e aparece o botão "Atualizar agora", que confere a internet antes.
+  * Ao abrir, o App já começa na cor do tema em uso (no escuro, sem clarão), e as fontes ficam
+    guardadas de uma versão para a outra.
+
 v2.18.6 — 27/12/2026
   * Contador de referências (cartão e editor): soma as passagens do texto e as dos apontamentos
     (linhas ↳), cada passagem uma vez só.
