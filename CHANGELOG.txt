@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.2 — 27/12/2026
+  * Ocasião nova: "Consagração", logo depois de "Vigília e oração". Vale na classificação e na
+    aprovação (Moderação), na sugestão da IA e nos filtros e busca da Biblioteca. As pregações
+    já classificadas não mudam.
+
 v2.18.1 — 27/12/2026
   * Medidor de substância: links do YouTube e marcas de tempo não contam mais como palavras do
     Pregador (acaba o alarme falso). Os limites continuam: 92% e 15%.
