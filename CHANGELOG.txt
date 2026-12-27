@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.1 — 27/12/2026
+  * Medidor de substância: links do YouTube e marcas de tempo não contam mais como palavras do
+    Pregador (acaba o alarme falso). Os limites continuam: 92% e 15%.
+  * Sem YouTube: também sai a frase de apresentação "A estrutura abaixo segue… do vídeo…", só
+    quando vem antes do primeiro título ou ponto e o texto tem link do YouTube.
+  * Enviar esboço: um traço separador (---) no começo do texto não vira mais o título.
+
 v2.18.0 — 27/12/2026
   * Reedição pelo Claude: o propósito é ORGANIZAR, não reescrever — o Claude usa as frases do
     próprio Pregador (move, divide, numera e põe títulos), sem resumir, parafrasear nem cortar;
