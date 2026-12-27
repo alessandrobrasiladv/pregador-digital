@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.19.1 — 27/12/2026
+  * Grupos: marcar um grupo não muda mais o tamanho dos botões nem empurra a página. O grupo marcado fica com
+    aparência de pressionado e a fileira rola suavemente para mostrá-lo com os vizinhos.
+  * Renomear, trocar cor e excluir o grupo ficam no botão ⋮ ao lado do título da página.
+  * O nome do grupo no título fica sempre numa linha só.
+
 v2.19.0 — 27/12/2026
   * Biblioteca: 8 reações no lugar do "Agradecer", da mais leve à mais intensa: Gostei, Edificante, Amém, Glória
     a Deus, Amei, Maravilhosa, Tocou meu coração e Avivou minha alma. Um toque escolhe, outro troca, a mesma
