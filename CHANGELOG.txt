@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.22.3 — 27/12/2026
+  * Tutorial de uso: a última tela agora é "Nos ajude a construir essa Família" e explica que o App cresce por indicação, de Pregador para Pregador.
+  * Tutorial: os botões ficam no mesmo lugar em todas as telas, também no tablet e no computador.
+  * Tela Compartilhar: texto novo, no mesmo sentido.
+
 v2.22.2 — 27/12/2026
   * Correção importante: se o aparelho falhasse ao ler as pregações na abertura, o App gravava os exemplos por cima delas. Agora ele tenta de novo, reabre o banco e, se não conseguir, não grava nada e mostra a tela "Não consegui abrir as suas pregações agora. Nada foi apagado.", com o botão "Tentar de novo".
   * Os exemplos entram só na primeira instalação. Se faltarem só os grupos, as pregações ficam e volta o grupo Geral.
