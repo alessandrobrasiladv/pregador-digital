@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.21.0 — 27/12/2026
+  * Bíblias: 21 versões em ordem única, numeradas, sendo 7 em outras línguas (inglês, espanhol, francês, alemão e
+    italiano) para ler e comparar. Apontamentos, padronização e referências cruzadas continuam em português.
+  * Saíram da lista O Livro, Nova Bíblia Viva, King James Fiel e Bíblia para Todos.
+  * O download só é aceito completo: 66 livros e o número certo de versículos.
+  * Verificar as publicadas: "Parar" vira "Fechar" no mesmo lugar e a janela não encolhe ao concluir.
+
 v2.20.5 — 27/12/2026
   * Celular e tablet: a Moderação é o primeiro item das Configurações (só para o administrador), com o mesmo cartão
     dos outros assuntos, e abre em página inteira. Saiu de Compartilhar; na Biblioteca usa o mesmo cartão.
