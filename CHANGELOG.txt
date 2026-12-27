@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.16.2 — 27/12/2026
+  * Ranking diário: fechado uma vez por dia à 0h (horário de Brasília), com as visitas até a
+    meia-noite, e a mesma lista para todos o dia inteiro. O aparelho guarda o ranking do dia
+    e não consulta o servidor de novo até a próxima 0h (abre na hora). Se o servidor demorar,
+    avisa e oferece "Tentar de novo". Servidor: arquivo 009.
+
+v2.16.1 — 27/12/2026
+  * Quem Somos: retirada a formação em segurança do trabalho (fica a formação técnica em informática).
+    "O Pregador Digital" em itálico e sem quebrar a linha no meio do nome.
+  * Tutoriais no mesmo padrão de Quem Somos: "Tutorial de uso" e "Pregação pública × privada"
+    aparecem abertos na página, cada passo como um tópico (o teste do microfone funciona ali),
+    com o botão "Ver passo a passo" para a versão em janela. Vale no celular, tablet e computador.
+
 v2.16.0 — 27/12/2026 — Fase B
   * Ranking da Biblioteca: as 100 pregações mais visitadas, aberto a todos (botão "Ranking"
     no alto da Biblioteca e ordem "Mais visitadas"). Cada aparelho conta uma visita por dia;
