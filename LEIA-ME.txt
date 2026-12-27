@@ -1,5 +1,5 @@
 O Pregador Digital — By Alessandro Brasil — O Pregador
-Versão 2.20.4 (histórico completo em CHANGELOG.txt)
+Versão 2.20.5 (histórico completo em CHANGELOG.txt)
 Distribuição exclusivamente gratuita: é proibido vender, revender, alugar ou cobrar por
 este app, no todo ou em parte, sem autorização escrita do autor (Termos de Uso, item 3).
 =====================================================================

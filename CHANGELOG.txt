@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.20.5 — 27/12/2026
+  * Celular e tablet: a Moderação é o primeiro item das Configurações (só para o administrador), com o mesmo cartão
+    dos outros assuntos, e abre em página inteira. Saiu de Compartilhar; na Biblioteca usa o mesmo cartão.
+  * Celular: ponto vermelho na aba Configurações quando há pendência na Moderação.
+  * Configurações no celular: sem a faixa que cortava os cartões ao rolar; "Vale para…" e "Configurar em separado…" na
+    mesma linha; barra de baixo com a mesma folga em todas as abas.
+
 v2.20.4 — 27/12/2026
   * Política de Privacidade (item 4): "Agradecimentos" virou "Reações", com o que o App guarda e mostra hoje.
   * Padronização em lote: depois de concluída, o botão "Parar" vira "Fechar" e fechar a janela não diz mais que foi
