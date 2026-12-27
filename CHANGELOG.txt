@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.19.4 — 27/12/2026
+  * Títulos das pregações e das páginas em Crimson Pro, com o circunflexo mais centrado ("você"). O nome do App
+    no cabeçalho continua em Cormorant. A letra vai dentro do App: vale sem internet.
+  * Computador: selo Pública/Privada e compartilhar acima do título, que passa a usar a largura toda do cartão.
+  * Celular estreito: "O Pregador Digital" inteiro no topo, com a versão logo abaixo.
+
 v2.19.3 — 27/12/2026
   * Estatística de uso: passa a registrar o tipo do aparelho (celular, tablet ou computador), detectado pelo
     próprio aparelho, sem ligação com a conta. A Política de Privacidade (item 5) informa esse dado.
