@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.17.7 — 27/12/2026
+  * "Padronizar todas": fechar a janela (X ou Esc) agora interrompe o lote, como o botão Parar.
+  * As pregações publicadas marcadas como reeditadas antes do padrão do Claude voltam para a
+    lista "Reeditar publicadas", para que todas passem pelo padrão novo (arquivo 014 no Supabase).
+
 v2.17.6 — 27/12/2026
   * Toda pregação passa pela padronização do Claude antes de entrar na Biblioteca:
     - pregação nova E edição de pregação publicada só são aprovadas depois da reedição pelo
