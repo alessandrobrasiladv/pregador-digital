@@ -5,6 +5,15 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.20.0 — 27/12/2026
+  * Moderação: parecer de conformidade 🟢 🟡 🔴 em cada pregação, com os trechos destacados no texto. A varredura
+    automática olha links, telefones, redes, e-mails, PIX, valores e palavras de venda em todo envio e edição.
+  * Moderação: o Claude dá o parecer na mesma chamada da padronização. Vermelho bloqueia “Aprovar” até editar o
+    trecho ou marcar “Revisado: pode publicar”, com o motivo guardado. Falar de pecado ou crime bíblico não é infração.
+  * Moderação: aba “Parecer das publicadas”, com o botão “Verificar as publicadas”.
+  * Biblioteca: “Denunciar” com as mesmas categorias. Termos de Uso e Privacidade atualizados.
+  * Supabase: arquivo 022.
+
 v2.19.5 — 27/12/2026
   * Púlpito: a barra do topo tem altura e lugares fixos. A voz e o cronômetro não se sobrepõem, e nada pula ao
     ligar ou desligar a voz nem ao iniciar o cronômetro. Sem espaço, a voz vira só o ícone; o toque diz o estado.
