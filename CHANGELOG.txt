@@ -5,6 +5,15 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.15.6 — 27/12/2026
+  * Quem Somos completo: quem está por trás do App, por que ele existe, o que é e o que não é,
+    missão, visão, valores com versículos, formação do autor, a fé (1 Sm 7:12) e contato.
+    Ali o público é chamado de "Pastor ou Profeta, o Ministro da Palavra de Deus".
+    No computador, a seção mostrava só o tutorial; agora mostra tudo, com os tutoriais abaixo.
+  * Compartilhar: o tutorial "Pregação pública × privada" passa para o início.
+  * Correção: no computador, o cartão "Convide" ficava espremido numa coluna estreita por causa
+    da linha de venda proibida (2.15.4). Também o texto da Biblioteca pública quebrava linhas.
+
 v2.15.5 — 27/12/2026
   * Estudos › ler capítulo: o toque simples só rola a tela (não seleciona mais o texto nem
     troca de tela). Dois toques num versículo selecionam; com a seleção ativa, cada toque
