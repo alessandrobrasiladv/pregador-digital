@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.20.1 — 27/12/2026
+  * Moderação: caso grave. A pregação fica bloqueada e o administrador é avisado (selo vermelho, aviso ao abrir o
+    App e notificação). A ficha do caso traz autor, motivo, trechos, outras pregações e denúncias.
+  * Moderação: arquivar, suspender a conta (reversível) ou excluir a conta (com motivo e segunda confirmação).
+    Nada é automático. O registro do caso fica guardado à parte, só para o administrador.
+  * O autor suspenso ou excluído vê o motivo ao abrir o App e o e-mail para pedir revisão.
+  * Padronização: a identificação do Pregador no meio do texto (nome, igreja, cidade, contatos) é retirada, porque
+    já está na assinatura, e não pesa no parecer. A tela da reedição mostra o que saiu.
+  * Termos de Uso e Privacidade atualizados. Supabase: arquivo 023.
+
 v2.20.0 — 27/12/2026
   * Moderação: parecer de conformidade 🟢 🟡 🔴 em cada pregação, com os trechos destacados no texto. A varredura
     automática olha links, telefones, redes, e-mails, PIX, valores e palavras de venda em todo envio e edição.
