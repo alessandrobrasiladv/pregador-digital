@@ -5,6 +5,37 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.15.5 — 27/12/2026
+  * Estudos › ler capítulo: o toque simples só rola a tela (não seleciona mais o texto nem
+    troca de tela). Dois toques num versículo selecionam; com a seleção ativa, cada toque
+    acrescenta ou tira um versículo — dá para marcar um trecho inteiro. Barra embaixo com
+    Copiar, WhatsApp, Comparar e Limpar. Vale para uma versão e para o lado a lado.
+  * Bíblias: retiradas do catálogo a Ave-Maria, a Edição Pastoral e a do Pe. Matos Soares
+    (base católica). Quem já tinha baixado: o App as apaga do aparelho ao abrir.
+  * Editor: os botões Introdução, PARTE I, 1. Ponto, a) Subponto inserem o título no lugar do
+    cursor. Sem cursor no texto, o App agora avisa para tocar primeiro no lugar desejado
+    (antes o título ia para o fim do texto, fora da vista). Ao inserir, confirma na tela.
+  * Configurações: "Tutorial" passa a se chamar "Quem Somos", com o objetivo do App, o
+    contato (e-mail e estado) e a nota de distribuição gratuita; os tutoriais continuam ali.
+
+v2.15.4 — 23/12/2026
+  * Termos de Uso, novo item 3 "Distribuição gratuita — venda proibida": é proibido vender,
+    revender, alugar, licenciar, cobrar pelo acesso ou comercializar o app, no todo ou em
+    parte, sem autorização escrita do autor. O resumo no alto dos Termos também diz isso.
+    Os itens seguintes foram renumerados (4 a 10).
+  * Compartilhar: linha discreta abaixo do link — distribuição gratuita, venda proibida.
+  * LEIA-ME: o aviso logo abaixo da versão.
+
+v2.15.3 — 23/12/2026
+  * Harpa › Importar letras: aceita arquivo Word (.docx), além de .txt e texto colado.
+  * Reconhece também o formato "Número. Título" (ex.: "15. Título do hino"), com estrofes
+    numeradas; a estrofe sem número vira o coro. Números repetidos logo em seguida (cópia
+    duplicada no arquivo) são ignorados, e as iniciais do autor no fim do hino saem.
+  * Bíblia › Ler capítulo lado a lado: botão "Destacar diferenças" também aqui — marca, em
+    cada versículo, as palavras que mudam em relação à versão de referência (rolando juntas
+    ou separadas).
+  * Bíblia: o texto da versão de referência deixou de aparecer em negrito.
+
 v2.15.2 — 23/12/2026
   * Estudos › Bíblia: botão "Lado a lado" em Comparar e em Ler capítulo (ligado de fábrica).
     Ligado: as versões ficam em colunas — 2 no celular, até 3 no tablet e no computador.
