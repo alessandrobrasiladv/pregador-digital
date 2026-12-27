@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.9 — 27/12/2026
+  * Biblioteca: um toque abre uma janela só, por mais vezes que a Biblioteca tenha sido visitada; os
+    botões Explorar por, filtros e Ranking também respondem uma vez por toque.
+  * Rodapé: ao fechar as Configurações, fica destacada a tela em que a pessoa está.
+  * Versículos: cada passagem entra uma vez só na pregação (Salmo 46:10 e Salmos 46:10 são a mesma);
+    padronizar de novo não cria cópia.
+  * Texto base: o versículo citado de novo num ponto aparece só no ponto, e a linha Texto base
+    continua no púlpito.
+  * Referências cruzadas não entram mais sozinhas: só pelo botão Inserir referências cruzadas.
+
 v2.18.8 — 27/12/2026
   * Troca de telas no celular sem piscar: a tela nova aparece inteira na hora, sem quadro vazio e sem
     misturar o texto de duas telas; ao fechar as Configurações, o rodapé continua visível.
