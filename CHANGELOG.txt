@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.20.4 — 27/12/2026
+  * Política de Privacidade (item 4): "Agradecimentos" virou "Reações", com o que o App guarda e mostra hoje.
+  * Padronização em lote: depois de concluída, o botão "Parar" vira "Fechar" e fechar a janela não diz mais que foi
+    interrompida.
+
 v2.20.3 — 27/12/2026
   * Moderação › Parecer das publicadas: a lista mostra só as pendentes (sem parecer, ou editadas depois dele), e o
     botão conta só essas. As já verificadas ficam no link "Ver as N com parecer". Ao terminar a verificação, a
