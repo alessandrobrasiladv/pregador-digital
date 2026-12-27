@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.13 — 27/12/2026
+  * Celular e tablet: no cartão da pregação, o selo Pública/Privada e o botão de compartilhar ficam na linha
+    do grupo e o título ocupa a largura toda. O total de esboços fica ao lado do título da lista.
+  * Celular e tablet: o botão "Selecionar" liga o modo seleção (caixinhas, "Selecionar todas" e ações);
+    "Concluir" sai dele. "Enviar vários arquivos" passou para o menu do botão "+ Nova".
+  * Fileiras que rolam para o lado: sem a barra do sistema, só a seta dourada e o esmaecimento. Na fileira
+    dos grupos, a seta não cobre mais os nomes.
+
 v2.18.12 — 27/12/2026
   * Excluir em lote: as pregações públicas marcadas também saem da Biblioteca, como ao excluir uma só. A
     confirmação diz quantas estão públicas.
