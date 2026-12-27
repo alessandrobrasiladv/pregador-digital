@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.18.11 — 27/12/2026
+  * Pregações: a seleção em lote agora existe também no tablet e no celular. A linha "Enviar vários
+    arquivos / Selecionar todas" fica sempre no lugar e as ações abrem num painel logo abaixo dela.
+    Ao rolar com itens marcados, uma barra fina no fim da tela leva às ações ou desmarca.
+  * Inserir apontamentos: usa a versão da Bíblia que predomina nos versículos (↳) da pregação. Se ela não
+    estiver baixada no aparelho, o App avisa e não insere nada.
+
 v2.18.10 — 27/12/2026
   * Referências cruzadas: entram na versão da Bíblia que predomina nos versículos (↳) da pregação, e não
     mais na Bíblia ativa. Se essa versão não estiver baixada no aparelho, o App avisa e não insere nada.
