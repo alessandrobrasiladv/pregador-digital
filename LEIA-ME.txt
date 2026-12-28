@@ -1,5 +1,5 @@
 O Pregador Digital — By Alessandro Brasil — O Pregador
-Versão 2.27.0 (histórico completo em CHANGELOG.txt)
+Versão 2.28.0 (histórico completo em CHANGELOG.txt)
 Distribuição exclusivamente gratuita: é proibido vender, revender, alugar ou cobrar por
 este app, no todo ou em parte, sem autorização escrita do autor (Termos de Uso, item 3).
 =====================================================================
@@ -23,6 +23,11 @@ Bíblias sem internet: Configurações > Citações > Baixar versões. O App nã
 Dicionário de situações (Estudos > Situações): 140 temas, 1.120 referências, aprovado em 28/12/2026. Vai dentro do index.html
   e funciona sem internet. O App guarda só os endereços; o texto do versículo vem sempre da Bíblia baixada.
 Frases de busca das Situações: as do dicionário e mais 345 (transicao/BUSCA_FRASES_EXTRAS.json), só para busca.
+Idiomas (Configurações > Idiomas): preachLangs, bibleHome e libLangs entram em backup e sincronização, como as falas; o idioma do App
+(pd-lang) fica só no aparelho. Um idioma novo entra na tela ao ser posto em PACKS (nome, voice, suggest) e no DIC (voz.fala-xx e
+voz.xx-explica); dic.cjs reprova se faltar. No servidor, a lista de idiomas também precisa crescer (SQL 025 e 026 e função "evento").
+Panorama > Idiomas precisa do SQL 026 (stats_langs e events.preach_langs). Para voltar atrás: 026_DESFAZER.sql.
+
 Notificações (Configurações > Notificações): escolhas guardadas só no aparelho (pd-nova). O aviso no celular precisa do SQL 025
 (tabela library_push, separada de push_subs) e da função "evento" com o tipo "published". Pregação sem tema só avisa depois de
 classificada, dentro de 24 horas. Para voltar atrás: 025_DESFAZER.sql.

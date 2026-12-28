@@ -5,6 +5,18 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.28.0 — 28/12/2026
+- Configurações > Idiomas: o idioma do App, os idiomas em que você prega (um ou mais) e, para cada um, a fala e a Bíblia dos
+  apontamentos. Desmarcar não apaga nada. "Língua do App" saiu de Tela. A fala é o mesmo ajuste de Voz.
+- Idioma da pregação: no menu de cada pregação (cartão e editor), para corrigir. O texto não muda, e há Desfazer. Pregação criada
+  com texto curto recebe, uma vez só, a sugestão de idioma quando o texto permitir. Sigla no cartão só com mais de um idioma.
+- Pregação já aprovada: a troca vale na cópia do Pregador; na Biblioteca, o idioma continua o da aprovação.
+- Biblioteca: "Mostrar pregações em" todos os idiomas (como antes) ou só os que eu prego; o filtro de idioma vale mais.
+- Pregações novas (ponto, linha e aviso no celular): agora nos idiomas em que você prega.
+- Panorama > Idiomas (administrador): aparelhos, uso, pregações, visitas, Bíblias e avisos por idioma, países e variantes, e os
+  aparelhos ativos por mês. A próxima língua sugerida foi para lá.
+- Estatística anônima: os idiomas em que se prega, só os códigos. Política de Privacidade atualizada nas quatro línguas.
+
 v2.27.0 — 28/12/2026
 - Configurações > Notificações: um lugar só para escolher o que avisa. A chave geral desliga tudo e, ao ligar de novo, devolve
   cada escolha. Pregações novas, aprovação e recusa, reações, versões editadas e lembrete de backup, cada um com a sua chave.
