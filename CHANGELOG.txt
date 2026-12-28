@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.28.2 — 28/12/2026
+- Cabeçalho igual em todas as páginas: seta, logo e nome da página. O logo leva à página principal, com as mesmas proteções da
+  seta (texto não salvo, pregação em andamento). Nenhum nome de página fica cortado.
+- Editor e púlpito: o título da pregação aparece inteiro, em uma linha própria quando não cabe ao lado do nome. No púlpito, a
+  altura da barra é fixada antes de a tela abrir e não muda durante a pregação. O nome do grupo saiu da barra.
+- O nome do App acompanha o idioma: O Pregador Digital, The Digital Preacher, Le Prédicateur Numérique e El Predicador Digital.
+  Quem já tem o App instalado continua com ele como está.
+- Lista de pregações: nome do grupo inteiro; se for comprido, em letra menor, sem mudar nada de lugar. No tablet, a lupa abre a busca na linha de baixo. Buscas com exemplo que cabe no campo.
+- Configurações: uma linha só no alto diz onde os ajustes valem; só o ajuste diferente traz a sua informação. "Configurar em
+  separado" aparece só onde algum ajuste pode ser separado.
+- Tela de atualização no idioma do App.
+- Situações: no tema Adultério, a passagem de José passou a ser Gênesis 39:7-12.
+
 v2.28.1 — 28/12/2026
 - Situações: a categoria e o tema abertos ficam dourados, e o que abre entra para a direita, ligado por uma linha. No resultado
   da busca também. Os botões não mudam de tamanho nem de lugar.

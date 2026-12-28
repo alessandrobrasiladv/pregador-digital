@@ -1,9 +1,9 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.28.1';
+const VERSION = 'pregador-v2.28.2';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './manifest-en.webmanifest', './manifest-fr.webmanifest', './manifest-es.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'no-cache' })).catch(() => null)))).then(() => self.skipWaiting()));
 });
@@ -20,12 +20,14 @@ self.addEventListener('activate', e => {
 const AVISOS = { en: [['Nova pregação para aprovar', 'New sermon awaiting approval'], ['Edição para aprovar', 'Edit awaiting approval'], ['Caso grave na Moderação', 'Serious case in Moderation'], ['Pregação bloqueada, aguardando a sua decisão.', 'Sermon blocked, awaiting your decision.'], ['Bíblia baixada', 'Bible downloaded'], ['Nova instalação', 'New installation'], [' — Um Pregador', ' — A Preacher']],
   fr: [['Nova pregação para aprovar', 'Nouvelle prédication à approuver'], ['Edição para aprovar', 'Modification à approuver'], ['Caso grave na Moderação', 'Cas grave dans la Modération'], ['Pregação bloqueada, aguardando a sua decisão.', 'Prédication bloquée, en attente de votre décision.'], ['Bíblia baixada', 'Bible téléchargée'], ['Nova instalação', 'Nouvelle installation'], [' — Um Pregador', ' — Un Prédicateur']],
   es: [['Nova pregação para aprovar', 'Nueva prédica por aprobar'], ['Edição para aprovar', 'Edición por aprobar'], ['Caso grave na Moderação', 'Caso grave en la Moderación'], ['Pregação bloqueada, aguardando a sua decisão.', 'Prédica bloqueada, en espera de su decisión.'], ['Bíblia baixada', 'Biblia descargada'], ['Nova instalação', 'Nueva instalación'], [' — Um Pregador', ' — Un Predicador']] };
+const NOMES = { en: "The Digital Preacher", fr: "Le Prédicateur Numérique", es: "El Predicador Digital" };
+const nomeDoApp = async () => { try { const m = await (await caches.open(READY)).match('./lingua'); return (m && NOMES[await m.text()]) || 'O Pregador Digital'; } catch { return 'O Pregador Digital'; } };
 const avisoNaLingua = async t => { try { const m = await (await caches.open(READY)).match('./lingua'), l = m ? AVISOS[await m.text()] : null; return l ? l.reduce((s, [a, b]) => s.replace(a, b), t) : t; } catch { return t; } };
 self.addEventListener('push', e => {
   let d = {}; try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data ? e.data.text() : '' }; }
   // pregação nova na Biblioteca: já vem na língua da pessoa, sem som, e a mais nova substitui a anterior
-  if (d.tag === 'nova-pregacao') { e.waitUntil(self.registration.showNotification(d.title || 'O Pregador Digital', { body: d.body || '', icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag, silent: true })); return; }
-  e.waitUntil((async () => self.registration.showNotification(await avisoNaLingua(d.title || 'O Pregador Digital'), { body: await avisoNaLingua(d.body || ''), icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag || undefined }))());
+  if (d.tag === 'nova-pregacao') { e.waitUntil((async () => self.registration.showNotification(d.title || await nomeDoApp(), { body: d.body || '', icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag, silent: true }))()); return; }
+  e.waitUntil((async () => self.registration.showNotification(d.title && d.title !== 'O Pregador Digital' ? await avisoNaLingua(d.title) : await nomeDoApp(), { body: await avisoNaLingua(d.body || ''), icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag || undefined }))());
 });
 self.addEventListener('notificationclick', e => {
   e.notification.close(); const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;
