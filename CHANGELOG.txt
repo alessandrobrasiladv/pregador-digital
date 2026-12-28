@@ -5,6 +5,11 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.22.6 — 27/12/2026
+  * Moderação no computador com janela estreita ou em pé: as pastas seguem a largura da própria barra, e nenhum número fica por cima do nome ao lado.
+  * Moderação: mudar o tamanho da janela não refaz mais a tela aberta.
+  * Panorama › Resumo: os três gráficos do topo ficam alinhados pelo pé e cabem no quadro em qualquer largura.
+
 v2.22.5 — 27/12/2026
   * Pregação sempre acessível: se as pregações foram lidas, o App abre, mesmo que grupos, configurações ou cópias não tenham aberto. O púlpito funciona por completo.
   * O que não abriu nunca é gravado nem sincronizado; o App continua tentando e, quando consegue, usa os dados reais sem recarregar a página e nunca durante a pregação.
