@@ -1,5 +1,5 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.22.6';
+const VERSION = 'pregador-v2.23.0';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
@@ -16,10 +16,12 @@ self.addEventListener('activate', e => {
     for (const k of old) { try { const c = await caches.open(k); for (const r of await c.keys()) if (FONT_HOST.test(r.url)) await f.put(r, await c.match(r)); } catch { } await caches.delete(k); }
   }).then(() => self.clients.claim()));
 });
-// avisos do administrador (Web Push)
+// avisos do administrador (Web Push): chegam em português; com o App em outra língua, as frases fixas são trocadas aqui
+const AVISOS = { en: [['Nova pregação para aprovar', 'New sermon awaiting approval'], ['Edição para aprovar', 'Edit awaiting approval'], ['Caso grave na Moderação', 'Serious case in Moderation'], ['Pregação bloqueada, aguardando a sua decisão.', 'Sermon blocked, awaiting your decision.'], ['Bíblia baixada', 'Bible downloaded'], ['Nova instalação', 'New installation'], [' — Um Pregador', ' — A Preacher']] };
+const avisoNaLingua = async t => { try { const m = await (await caches.open(READY)).match('./lingua'), l = m ? AVISOS[await m.text()] : null; return l ? l.reduce((s, [a, b]) => s.replace(a, b), t) : t; } catch { return t; } };
 self.addEventListener('push', e => {
   let d = {}; try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data ? e.data.text() : '' }; }
-  e.waitUntil(self.registration.showNotification(d.title || 'O Pregador Digital', { body: d.body || '', icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag || undefined }));
+  e.waitUntil((async () => self.registration.showNotification(await avisoNaLingua(d.title || 'O Pregador Digital'), { body: await avisoNaLingua(d.body || ''), icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag || undefined }))());
 });
 self.addEventListener('notificationclick', e => {
   e.notification.close(); const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;

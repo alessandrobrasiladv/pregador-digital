@@ -5,6 +5,98 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.23.0 — 27/12/2026
+- App em inglês. Em Configurações › Tela › Língua do App: Automático, Português ou English. Quem já usa o App continua
+  em português; instalação nova segue a língua do aparelho. Trocar pede para reabrir, nunca durante a pregação, e não
+  altera nenhuma pregação.
+- Tutorial, Compartilhar, Quem Somos, Biblioteca, Moderação, avisos no aparelho, Termos de Uso e Política de Privacidade
+  em inglês (nos dois últimos, em caso de dúvida, vale o texto em português).
+- Pregações em inglês: 66 livros, abreviações, referências escritas e faladas ("First Corinthians chapter thirteen verse
+  four", "Psalm one nineteen"), voz dos Estados Unidos, Reino Unido, Nigéria, Quênia, Gana, África do Sul e Tanzânia.
+- Cada pregação guarda a própria língua, também no backup, na sincronização e na cópia. Pregação em português funciona
+  inteira com o App em inglês, e o contrário também. Sem Bíblia na língua da pregação, nenhum versículo de outra língua
+  entra: o App pede para baixar.
+- Com o App em inglês, a KJV e a BSB aparecem primeiro e a KJV é a sugerida. O número de cada Bíblia não muda.
+- Sincronização entre um aparelho na versão nova e outro na antiga: a língua anotada nas pregações não conta como mudança
+  (os dois se regravavam na conta sem fim; nenhuma pregação se perdia).
+- Tema, ocasião e livro da Biblioteca aparecem na língua do App; o valor gravado não muda.
+- Singular e plural corrigidos em português (75 textos; N = número). Com zero, sempre no plural ("0 pontos"):
+  · antes: "Nenhum apontamento inserido: N referência(s) sem texto na base atual" → agora: "Nenhum apontamento inserido: N referência sem texto na base atual" / "Nenhum apontamento inserido: N referências sem texto na base atual"
+  · antes: "N linha(s) de apontamento removida(s)" → agora: "N linha de apontamento removida" / "N linhas de apontamento removidas"
+  · antes: "N referência(s) inserida(s)" → agora: "N referência inserida" / "N referências inseridas"
+  · antes: "· N Bíblia(s) lida(s)" → agora: "· N Bíblia lida" / "· N Bíblias lidas"
+  · antes: "N Bíblia(s) gravada(s) em N" → agora: "N Bíblia gravada em N" / "N Bíblias gravadas em N"
+  · antes: "N Bíblia(s) nova(s) lida(s) da pasta" → agora: "N Bíblia nova lida da pasta" / "N Bíblias novas lidas da pasta"
+  · antes: "N pregação(ões) movida(s)" → agora: "N pregação movida" / "N pregações movidas"
+  · antes: "N cópia(s) criada(s)" → agora: "N cópia criada" / "N cópias criadas"
+  · antes: "Enviar N arquivo(s)" → agora: "Enviar N arquivo" / "Enviar N arquivos"
+  · antes: "N cópia(s). Restaurar substitui grupos e pregações atuais (uma cópia do estado atual é criad…" → agora: "N cópia. Restaurar substitui grupos e pregações atuais (uma cópia do estado atual é criada a…" / "N cópias. Restaurar substitui grupos e pregações atuais (uma cópia do estado atual é criada …"
+  · antes: "· N gravada(s)" → agora: "· N gravada" / "· N gravadas"
+  · antes: "· N lida(s)" → agora: "· N lida" / "· N lidas"
+  · antes: "N apontamento(s) inserido(s)" → agora: "N apontamento inserido" / "N apontamentos inseridos"
+  · antes: "N pregação(ões) marcada(s) como pública(s)" → agora: "N pregação marcada como pública" / "N pregações marcadas como públicas"
+  · antes: "N pregação(ões) marcada(s) como privada(s)" → agora: "N pregação marcada como privada" / "N pregações marcadas como privadas"
+  · antes: "N apontamento(s) inserido(s) · N sem texto na base (baixe a Bíblia em Configurações › Citações)" → agora: "N apontamento inserido · N sem texto na base (baixe a Bíblia em Configurações › Citações)" / "N apontamentos inseridos · N sem texto na base (baixe a Bíblia em Configurações › Citações)"
+  · antes: "↳ N apontamento(s)" → agora: "↳ N apontamento" / "↳ N apontamentos"
+  · antes: "✎ N nota(s)" → agora: "✎ N nota" / "✎ N notas"
+  · antes: "N+ resultado(s) para “N”" → agora: "N+ resultado para “N”" / "N+ resultados para “N”"
+  · antes: "N resultado(s) para “N”" → agora: "N resultado para “N”" / "N resultados para “N”"
+  · antes: "N apontamento(s) inserido(s) · cruzadas indisponíveis: N" → agora: "N apontamento inserido · cruzadas indisponíveis: N" / "N apontamentos inseridos · cruzadas indisponíveis: N"
+  · antes: "N padronizada(s) · N para revisar à mão · interrompido" → agora: "N padronizada · N para revisar à mão · interrompido" / "N padronizadas · N para revisar à mão · interrompido"
+  · antes: "N padronizada(s) · N para revisar à mão" → agora: "N padronizada · N para revisar à mão" / "N padronizadas · N para revisar à mão"
+  · antes: "N padronizada(s) · interrompido" → agora: "N padronizada · interrompido" / "N padronizadas · interrompido"
+  · antes: "N padronizada(s)" → agora: "N padronizada" / "N padronizadas"
+  · antes: "N pregação(ões) reorganizada(s) — desfaça pelo Histórico de cada uma" → agora: "N pregação reorganizada — desfaça pelo Histórico" / "N pregações reorganizadas — desfaça pelo Histórico de cada uma"
+  · antes: "Marcar as N pregação(ões) como" → agora: "Marcar N pregação como" / "Marcar as N pregações como"
+  · antes: "N de N pregação(ões) criada(s)" → agora: "N de N pregação criada" / "N de N pregações criadas"
+  · antes: "O grupo N será excluído. Suas N pregação(ões) serão movidas para N — nenhum esboço será apag…" → agora: "O grupo N será excluído. Sua N pregação será movida para N — nenhum esboço será apagado." / "O grupo N será excluído. Suas N pregações serão movidas para N — nenhum esboço será apagado."
+  · antes: "N pregação(ões) da fila passam pelo padrão do Claude, uma por vez. Depois, você confere e ap…" → agora: "N pregação da fila passa pelo padrão do Claude, uma por vez. Depois, você confere e aprova c…" / "N pregações da fila passam pelo padrão do Claude, uma por vez. Depois, você confere e aprova…"
+  · antes: "N pregação(ões) publicada(s) passam pelo padrão do Claude, uma por vez. A que perder alguma …" → agora: "N pregação publicada passa pelo padrão do Claude, uma por vez. A que perder alguma referênci…" / "N pregações publicadas passam pelo padrão do Claude, uma por vez. A que perder alguma referê…"
+  · antes: "N versículo(s) marcados “[conferir]” não puderam ser verificados na Bíblia do aparelho." → agora: "N versículo marcado “[conferir]” não pôde ser verificado na Bíblia do aparelho." / "N versículos marcados “[conferir]” não puderam ser verificados na Bíblia do aparelho."
+  · antes: "N versículo(s) marcados “[conferir]” não puderam ser verificados na Bíblia do aparelho — imp…" → agora: "N versículo marcado “[conferir]” não pôde ser verificado na Bíblia do aparelho — importe a B…" / "N versículos marcados “[conferir]” não puderam ser verificados na Bíblia do aparelho — impor…"
+  · antes: "N referência(s) sugerida(s) pela IA estão marcadas “(sugerida)”." → agora: "N referência sugerida pela IA está marcada “(sugerida)”." / "N referências sugeridas pela IA estão marcadas “(sugerida)”."
+  · antes: "N novas versãoões editadas das suas pregações" → agora: "N nova versão editada das suas pregações" / "N novas versões editadas das suas pregações"
+  · antes: "Na Biblioteca · N versãoões editadasNN" → agora: "Na Biblioteca · N versão editadaNN" / "Na Biblioteca · N versões editadasNN"
+  · antes: "N versãoões editadas a partir desta" → agora: "N versão editada a partir desta" / "N versões editadas a partir desta"
+  · antes: "N referência(s) cruzada(s) e N apontamento(s) inserido(s)" → agora: "N referência cruzada e N apontamento inseridos" / "N referências cruzadas e N apontamentos inseridos"
+  · antes: "N apontamento(s) e N referência(s) cruzada(s) inserido(s)" → agora: "N apontamento e N referência cruzada inseridos" / "N apontamentos e N referências cruzadas inseridos"
+  · antes: "N apontamento(s) e N referência(s) cruzada(s) inserido(s) · cruzadas indisponíveis: N" → agora: "N apontamento e N referência cruzada inseridos · cruzadas indisponíveis: N" / "N apontamentos e N referências cruzadas inseridos · cruzadas indisponíveis: N"
+  · antes: "N referência(s) sugerida(s) pela IA estão marcadas “(sugerida)”. N versículo(s) marcados “[c…" → agora: "N referência sugerida pela IA está marcada “(sugerida)”. N versículo marcado “[conferir]” nã…" / "N referências sugeridas pela IA estão marcadas “(sugerida)”. N versículos marcados “[conferi…"
+  · antes: "Texto reorganizado: N pontos — desfaça pelo Histórico se quiser" → agora: "Texto reorganizado: N ponto — desfaça pelo Histórico se quiser" / "Texto reorganizado: N pontos — desfaça pelo Histórico se quiser"
+  · antes: "Antes · N palavras" → agora: "Antes · N palavra" / "Antes · N palavras"
+  · antes: "Depois · N palavras" → agora: "Depois · N palavra" / "Depois · N palavras"
+  · antes: "N palavras" → agora: "N palavra" / "N palavras"
+  · antes: "N aparelhos já vistos" → agora: "N aparelho já visto" / "N aparelhos já vistos"
+  · antes: "N usos das pregações" → agora: "N uso das pregações" / "N usos das pregações"
+  · antes: "N tem N capítulos" → agora: "N tem N capítulo" / "N tem N capítulos"
+  · antes: "N N tem N versículos" → agora: "N N tem N versículo" / "N N tem N versículos"
+  · antes: "N capítulos" → agora: "N capítulo" / "N capítulos"
+  · antes: "N versículos" → agora: "N versículo" / "N versículos"
+  · antes: "Nenhuma Bíblia baixada — usando a amostra demonstrativa (N versículos)." → agora: "Nenhuma Bíblia baixada — usando a amostra demonstrativa (N versículo)." / "Nenhuma Bíblia baixada — usando a amostra demonstrativa (N versículos)."
+  · antes: "NN versículosN" → agora: "NN versículoN" / "NN versículosN"
+  · antes: "Lado a lado mostra as N primeiras versões marcadas; mude a ordem com a seta ↑ em Comparar." → agora: "Lado a lado mostra a primeira versão marcada; mude a ordem com a seta ↑ em Comparar." / "Lado a lado mostra as N primeiras versões marcadas; mude a ordem com a seta ↑ em Comparar."
+  · antes: "N versões lado a lado · dois toques num versículo para selecionar" → agora: "N versão lado a lado · dois toques num versículo para selecionar" / "N versões lado a lado · dois toques num versículo para selecionar"
+  · antes: "N pontos" → agora: "N ponto" / "N pontos"
+  · antes: "N pontosNN · N de retórica" → agora: "N pontoNN · N de retórica" / "N pontosNN · N de retórica"
+  · antes: "N pontosNN" → agora: "N pontoNN" / "N pontosNN"
+  · antes: "+ N pontos" → agora: "+ N ponto" / "+ N pontos"
+  · antes: "N — N pontos" → agora: "N — N ponto" / "N — N pontos"
+  · antes: "N referências" → agora: "N referência" / "N referências"
+  · antes: "N delas estão públicas e sairão da Biblioteca." → agora: "N delas está pública e sairá da Biblioteca." / "N delas estão públicas e sairão da Biblioteca."
+  · antes: "N pregações" → agora: "N pregação" / "N pregações"
+  · antes: "Restaurar a cópia de N (N pregações)? O estado atual será guardado como nova cópia antes." → agora: "Restaurar a cópia de N (N pregação)? O estado atual será guardado como nova cópia antes." / "Restaurar a cópia de N (N pregações)? O estado atual será guardado como nova cópia antes."
+  · antes: "N dias de uso somados" → agora: "N dia de uso somado" / "N dias de uso somados"
+  · antes: "Bíblia importada: N versículos em N livros (Ns)" → agora: "Bíblia importada: N versículo em N livro (Ns)" / "Bíblia importada: N versículos em N livros (Ns)"
+  · antes: "N grupos e N pregações encontrados. Como importar?" → agora: "N grupo e N pregação encontrados. Como importar?" / "N grupos e N pregações encontrados. Como importar?"
+  · antes: "N grupos · N pregações" → agora: "N grupo · N pregação" / "N grupos · N pregações"
+  · antes: "N bíblicos" → agora: "N bíblico" / "N bíblicos"
+  · antes: "N notas" → agora: "N nota" / "N notas"
+  · antes: "N pregações na Biblioteca" → agora: "N pregação na Biblioteca" / "N pregações na Biblioteca"
+  · antes: "N reações" → agora: "N reação" / "N reações"
+  · antes: "N visitas" → agora: "N visita" / "N visitas"
+  · antes: "N denúncias" → agora: "N denúncia" / "N denúncias"
+  · antes: "“N” — 🔴 N trechos para revisarN" → agora: "“N” — 🔴 N trecho para revisarN" / "“N” — 🔴 N trechos para revisarN"
+
 v2.22.6 — 27/12/2026
   * Moderação no computador com janela estreita ou em pé: as pastas seguem a largura da própria barra, e nenhum número fica por cima do nome ao lado.
   * Moderação: mudar o tamanho da janela não refaz mais a tela aberta.
