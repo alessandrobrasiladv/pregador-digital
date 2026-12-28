@@ -5,6 +5,25 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.24.0 — 28/12/2026
+- App em francês e em espanhol. Em Configurações › Tela › Língua do App: Automático, Português, English, Français ou
+  Español. Quem já usa o App continua na sua língua; instalação nova segue a língua do aparelho.
+- Tutorial, Biblioteca, Moderação, inteligência artificial, avisos no aparelho, Termos de Uso e Política de Privacidade
+  nas quatro línguas (nos dois últimos, em caso de dúvida, vale o texto em português).
+- Pregações em francês e em espanhol: 66 livros, abreviações, referências escritas e faladas ("première aux Corinthiens
+  chapitre treize verset quatre", "primera de Corintios capítulo trece versículo cuatro"). Em francês, também septante,
+  huitante e nonante.
+- Voz: França e países da África, Bélgica, Suíça, Canadá e Haiti; América Latina, Estados Unidos e Espanha. Se o aparelho
+  não tiver a voz escolhida, o App passa para outra da mesma língua e avisa uma vez.
+- Bíblias sugeridas: Louis Segond 1910 em francês e Reina-Valera 1909 em espanhol. O número de cada Bíblia não muda.
+- Pregação numa língua com o App em outra funciona entre as quatro.
+- Comparação de palavras: "cœur" e "coeur" contam como a mesma palavra.
+- Sincronização pelo GitHub: instalação nova começa com o campo do repositório vazio, com um exemplo. Quem já usa o GitHub
+  continua no mesmo repositório.
+- Menu das Configurações: título longo ocupa duas linhas em vez de ser cortado. No celular, "Enviar backup" cabe no botão.
+- Correções no texto em inglês ("delivery notes", "Artificial Intelligence (AI)", "Management Center" e outras) e uma
+  frase da tela de Configurações que aparecia em português no App em inglês.
+
 v2.23.0 — 27/12/2026
 - App em inglês. Em Configurações › Tela › Língua do App: Automático, Português ou English. Quem já usa o App continua
   em português; instalação nova segue a língua do aparelho. Trocar pede para reabrir, nunca durante a pregação, e não
