@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.28.1 — 28/12/2026
+- Situações: a categoria e o tema abertos ficam dourados, e o que abre entra para a direita, ligado por uma linha. No resultado
+  da busca também. Os botões não mudam de tamanho nem de lugar.
+- Panorama › Idiomas e "Ver os números por mês": o que abre também fica ligado por uma linha.
+- Moderação (administrador): a aba "Pregadores" passou a se chamar "Contas" e vem primeiro no Panorama. Mostra as contas novas
+  desde a última visita, hoje, em 7 e em 30 dias e o total; a lista tem filtros e busca. Selo dourado só quando há conta nova.
+- O lembrete de backup não abre mais no meio da volta do login do Google, quando o App está ligando os aparelhos.
+- Bíblias: quem nunca escolheu a versão padrão não corre mais o risco de ver outra Bíblia ativa ao abrir o App.
+- Configurações: fechar a janela logo depois de abrir uma seção não gera mais erro.
+
 v2.28.0 — 28/12/2026
 - Configurações > Idiomas: o idioma do App, os idiomas em que você prega (um ou mais) e, para cada um, a fala e a Bíblia dos
   apontamentos. Desmarcar não apaga nada. "Língua do App" saiu de Tela. A fala é o mesmo ajuste de Voz.
