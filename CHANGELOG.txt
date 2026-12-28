@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.26.1 — 28/12/2026
+- Situações: a busca entende mais jeitos de falar da dor ("minha mãe morreu", "estou com câncer", "fui demitido",
+  "meu marido me traiu"), nas quatro línguas. Temas, referências e ligações não mudaram.
+- Versículos sem espaço sobrando antes da pontuação ("Senhor ," vira "Senhor,") ao mostrar, copiar, criar pregação e
+  imprimir, também nas Bíblias já baixadas. O espaço próprio do francês continua.
+- Em inglês, uma referência de um salmo só aparece como "Psalm 42:11"; o livro na lista continua "Psalms".
+
 v2.26.0 — 28/12/2026
 - Estudos › Situações: 140 temas em 12 categorias, cada um com 8 referências e o versículo inteiro na sua Bíblia de leitura.
   Busca do jeito que se fala, por texto ou por voz ("tô cansado", "perdi meu filho"), sem IA e sem internet (a voz segue os
