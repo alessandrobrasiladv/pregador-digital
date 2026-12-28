@@ -5,6 +5,17 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.27.0 — 28/12/2026
+- Configurações > Notificações: um lugar só para escolher o que avisa. A chave geral desliga tudo e, ao ligar de novo, devolve
+  cada escolha. Pregações novas, aprovação e recusa, reações, versões editadas e lembrete de backup, cada um com a sua chave.
+- Pregação nova na Biblioteca: um ponto dourado no botão Biblioteca e, em Pregações, uma linha com o título da mais recente.
+  O ponto some ao abrir a Biblioteca; a linha sai ao abrir a pregação ou depois de 7 dias. No cartão, a marca "Nova".
+- Aviso no celular e no tablet (desligado de início): sem som, no máximo um por dia ou um por semana, só na língua do App e nos
+  temas escolhidos. Não exige conta. Também pelo botão "Avisar neste aparelho", na Biblioteca.
+- As escolhas valem só no aparelho: não entram em sincronização nem em backup. Nada aparece no púlpito.
+- Desligar cala só o aviso: a situação, as reações e as versões continuam na própria pregação. Os avisos da Moderação são separados.
+- Tutorial: as Notificações. Política de Privacidade: o que o aviso guarda e quando é apagado, nas quatro línguas.
+
 v2.26.1 — 28/12/2026
 - Situações: a busca entende mais jeitos de falar da dor ("minha mãe morreu", "estou com câncer", "fui demitido",
   "meu marido me traiu"), nas quatro línguas. Temas, referências e ligações não mudaram.

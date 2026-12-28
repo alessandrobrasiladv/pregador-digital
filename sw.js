@@ -1,5 +1,5 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.26.1';
+const VERSION = 'pregador-v2.27.0';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
@@ -23,11 +23,15 @@ const AVISOS = { en: [['Nova pregação para aprovar', 'New sermon awaiting appr
 const avisoNaLingua = async t => { try { const m = await (await caches.open(READY)).match('./lingua'), l = m ? AVISOS[await m.text()] : null; return l ? l.reduce((s, [a, b]) => s.replace(a, b), t) : t; } catch { return t; } };
 self.addEventListener('push', e => {
   let d = {}; try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data ? e.data.text() : '' }; }
+  // pregação nova na Biblioteca: já vem na língua da pessoa, sem som, e a mais nova substitui a anterior
+  if (d.tag === 'nova-pregacao') { e.waitUntil(self.registration.showNotification(d.title || 'O Pregador Digital', { body: d.body || '', icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag, silent: true })); return; }
   e.waitUntil((async () => self.registration.showNotification(await avisoNaLingua(d.title || 'O Pregador Digital'), { body: await avisoNaLingua(d.body || ''), icon: 'icon-192.png', badge: 'icon-96.png', data: { url: d.url || './' }, tag: d.tag || undefined }))());
 });
 self.addEventListener('notificationclick', e => {
   e.notification.close(); const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;
-  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => { for (const c of list) { if (c.url.startsWith(self.registration.scope) && 'navigate' in c) { return c.navigate(url).then(w => (w || c).focus()); } } return self.clients.openWindow(url); }));
+  // com o App aberto, a pregação nova abre nele, sem recarregar a página nem interromper o púlpito
+  const nova = new URL(url).searchParams.get('nova');
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => { if (nova) { const c = list.find(x => x.url.startsWith(self.registration.scope)); if (c) { c.postMessage({ nova }); return c.focus(); } } for (const c of list) { if (c.url.startsWith(self.registration.scope) && 'navigate' in c) { return c.navigate(url).then(w => (w || c).focus()); } } return self.clients.openWindow(url); }));
 });
 self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
