@@ -1,5 +1,5 @@
 O Pregador Digital — By Alessandro Brasil — O Pregador
-Versão 2.25.1 (histórico completo em CHANGELOG.txt)
+Versão 2.26.0 (histórico completo em CHANGELOG.txt)
 Distribuição exclusivamente gratuita: é proibido vender, revender, alugar ou cobrar por
 este app, no todo ou em parte, sem autorização escrita do autor (Termos de Uso, item 3).
 =====================================================================
@@ -19,6 +19,13 @@ No tablet (Chrome): abra a URL https://..., menu ⋮ > "Instalar app" / "Adicion
 Na primeira vez em que tocar em "Voz desligada", permita o microfone.
 Bíblias sem internet: Configurações > Citações > Baixar versões. O App não hospeda nenhuma: baixa dos projetos públicos
   thiagobodruk/bible, scrollmapper/bible_databases e midvash/bible-data.
+
+Dicionário de situações (Estudos > Situações): 140 temas, 1.120 referências, aprovado em 28/12/2026. Vai dentro do index.html
+  e funciona sem internet. O App guarda só os endereços; o texto do versículo vem sempre da Bíblia baixada.
+Números de emergência (temas de vida, violência e tratamento): 247 países, conferidos em 2026-12-28.
+  Fontes: Android ecc (eccdata), Google libphonenumber ShortNumberMetadata, Wikipedia List of emergency telephone numbers,
+  NCC Nigeria (NG), gov.uk (CD) e CIA World Factbook (GQ). Regra: número só entra com duas fontes; sem confirmação, o App
+  não mostra número. O país vem do fuso do aparelho e pode ser trocado na tela.
 
 Atualizar para uma versão nova:
   Substitua TODOS os arquivos no mesmo endereço (mesma pasta / mesmo repositório).

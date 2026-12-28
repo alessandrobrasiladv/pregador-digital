@@ -5,6 +5,19 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.26.0 — 28/12/2026
+- Estudos › Situações: 140 temas em 12 categorias, cada um com 8 referências e o versículo inteiro na sua Bíblia de leitura.
+  Busca do jeito que se fala, por texto ou por voz ("tô cansado", "perdi meu filho"), sem IA e sem internet (a voz segue os
+  limites do aparelho). A busca da Bíblia também sugere o tema.
+- "Criar pregação": as referências marcadas viram um esboço novo e privado (texto base, pontos com o versículo, e Introdução,
+  Conclusão e Oração final só com o título). "Inserir na pregação aberta" faz o mesmo no esboço em edição, com Desfazer.
+- "Acrescentar referência": as suas ficam em cada tema, no aparelho e no backup em arquivo.
+- Em cada referência: Copiar, Ler o capítulo e Comparar.
+- Temas de risco de vida, violência e tratamento trazem um aviso discreto ao Pastor, com o número de emergência do país do
+  aparelho (247 países) e a opção de trocar o país. O aviso não entra na pregação, na impressão nem no púlpito.
+- Tutorial de uso com a tela "Busque pela situação".
+- Tudo em português, inglês, francês e espanhol.
+
 v2.25.1 — 28/12/2026
 - Textos: a cópia das pregações fica no servidor do App, ligada à conta Google (e não na conta Google).
 - Se a internet cair logo na volta do Google, o pedido de levar as pregações aos outros aparelhos não se perde: o App avisa
