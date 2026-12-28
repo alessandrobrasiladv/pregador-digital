@@ -5,6 +5,14 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.25.1 — 28/12/2026
+- Textos: a cópia das pregações fica no servidor do App, ligada à conta Google (e não na conta Google).
+- Se a internet cair logo na volta do Google, o pedido de levar as pregações aos outros aparelhos não se perde: o App avisa
+  e termina sozinho, com as mesmas perguntas de sempre (outra conta e somar pregações).
+- "Conta em uso" só aparece com o e-mail ou o nome.
+- IA: Claude Sonnet 5.6 e Claude Opus 5.6 entram nas listas de modelos. O modelo padrão e o já escolhido não mudam.
+- Ajustes de texto em inglês, francês e espanhol; o passo da chave do Claude cita o botão "Testar Claude".
+
 v2.25.0 — 28/12/2026
 - "Usar em outro aparelho": uma tela só leva as suas pregações para o tablet, o computador ou outro celular. Entradas:
   Configurações › Sincronização, menu da conta e Central › Aparelhos. Mostra só o próximo passo e, com tudo ligado, o QR
