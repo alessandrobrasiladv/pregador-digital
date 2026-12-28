@@ -5,6 +5,23 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.25.0 — 28/12/2026
+- "Usar em outro aparelho": uma tela só leva as suas pregações para o tablet, o computador ou outro celular. Entradas:
+  Configurações › Sincronização, menu da conta e Central › Aparelhos. Mostra só o próximo passo e, com tudo ligado, o QR
+  code, "Copiar link", "Enviar para mim" e os aparelhos conectados. O link leva só o endereço do App.
+- No aparelho novo, o link abre direto em "Entre com a mesma conta Google"; no fim, "Pronto!" e quantas pregações chegaram.
+- Quem entra para publicar recebe uma pergunta, uma vez, sobre levar as pregações aos outros aparelhos. Nada liga sem o sim.
+- Proteção: antes de somar, o App avisa quantas pregações são; se a conta for outra, ele para, mostra as duas e pergunta.
+  Exemplo apagado não volta. Queda de internet no meio não perde nada: o App termina sozinho.
+- Sair da conta vale só para aquele aparelho e pode apagar as pregações dele (aparelho emprestado), depois de conferir que
+  tudo está na conta.
+- Tutorial novo: "Suas pregações em todos os aparelhos", com o caminho do tablet e o do computador.
+- "Testar conexão", em Configurações › Sincronização: confere internet, versão, conta, Biblioteca, Bíblias e IA, diz o que
+  fazer e copia um resumo sem dados pessoais nem chaves.
+- Moderação › Panorama: aparelhos fora da versão nova e próxima língua sugerida.
+- Configurações › Voz mostra a língua do acompanhamento.
+- Política de Privacidade: o aparelho guarda qual foi a última conta usada nele.
+
 v2.24.0 — 28/12/2026
 - App em francês e em espanhol. Em Configurações › Tela › Língua do App: Automático, Português, English, Français ou
   Español. Quem já usa o App continua na sua língua; instalação nova segue a língua do aparelho.
