@@ -5,6 +5,13 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.31.1 — 29/12/2026
+- Títulos inteiros em "Minhas pregações públicas" e nas versões, com a situação numa coluna só dela (no celular, embaixo do título).
+- A ordenação da Biblioteca quebra em linhas no computador e no tablet. Nenhuma seta cobre um nome.
+- Administrador: a conferência da tradução compara só as palavras do Pregador e não recusa mais a tradução certa. O que foi pago fica
+  guardado no computador, e cada linha marcada mostra o motivo e pode ser corrigida ou refeita sozinha.
+- Nome de grupo, linha da pregação nova, listas de tema, de uso e de Bíblia: inteiros, em quantas linhas precisar.
+
 v2.31.0 — 29/12/2026
 - Idioma do App à vista: no computador e no tablet, um botão no alto da página inicial mostra a língua em uso e abre a lista. No celular,
   é a primeira linha de Configurações. Ao trocar, o App reabre na mesma página, aba e posição.
