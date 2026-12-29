@@ -1,5 +1,5 @@
 O Pregador Digital — By Alessandro Brasil — O Pregador
-Versão 2.29.0 (histórico completo em CHANGELOG.txt)
+Versão 2.29.1 (histórico completo em CHANGELOG.txt)
 Distribuição exclusivamente gratuita: é proibido vender, revender, alugar ou cobrar por
 este app, no todo ou em parte, sem autorização escrita do autor (Termos de Uso, item 3).
 =====================================================================
@@ -17,7 +17,7 @@ Publicação gratuita em HTTPS (escolha uma):
 
 No tablet (Chrome): abra a URL https://..., menu ⋮ > "Instalar app" / "Adicionar à tela inicial".
 Na primeira vez em que tocar em "Voz desligada", permita o microfone.
-Bíblias sem internet: Configurações > Citações > Baixar versões. O App não hospeda nenhuma: baixa dos projetos públicos
+Bíblias sem internet: Configurações > Citações > Bíblias. O App não hospeda nenhuma: baixa dos projetos públicos
   thiagobodruk/bible, scrollmapper/bible_databases e midvash/bible-data.
 
 Dicionário de situações (Estudos > Situações): 140 temas, 1.120 referências, aprovado em 28/12/2026. Vai dentro do index.html

@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.29.1 — 29/12/2026
+- Bíblias: as 21 versões sempre à vista, agrupadas por idioma, no computador, no tablet e no celular. O idioma do App vem primeiro.
+- As baixadas têm o selo "Baixada" e fundo creme; as outras mostram o tamanho e o botão Baixar. Nada muda de lugar ao baixar ou remover.
+- Se o texto de uma Bíblia não estiver no aparelho, a lista oferece "Baixar de novo".
+- Nome inteiro de cada Bíblia, sem cortes. No leitor e na comparação, as baixadas aparecem no mesmo agrupamento.
+
 v2.29.0 — 28/12/2026
 - Biblioteca: a pregação aparece no idioma do App, com acesso ao original. Os versículos vêm da Bíblia de cada idioma.
 - Biblioteca: data de publicação e da última revisão, com o que mudou. O autor revisa e envia pelo botão "Enviar revisão"; até a
