@@ -5,6 +5,18 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.32.0 — 29/12/2026
+- Tradução só para quem pede. A Biblioteca não mostra nada sobre tradução: no menu ⋮ da pregação aberta, "Ler em outro idioma" traz o
+  original, os idiomas prontos e, nos que faltam, "Pedir" (com ou sem conta). Quando fica pronta, um aviso dentro do App.
+- Administrador: pregação nova e revisão são aprovadas no original; a tradução é opcional. "Traduções pedidas" em Precisa de você, da mais
+  pedida para a menos, e "Traduzir publicadas" com caixas por idioma, nada marcado ao abrir.
+- Título e sinopse na língua de quem lê, na lista, na busca, no Ranking e no aviso de pregação nova, mesmo sem a pregação traduzida. Ao abrir
+  uma dessas, vêm a sinopse, as referências, "Pedir a tradução" e "Ler no original".
+- Pregação com tradução: a linha "Disponível também em..." troca o texto na mesma janela, e Compartilhar pergunta o idioma.
+- "Usar esta pregação" copia o texto que está na tela.
+- Administrador: ao aprovar, "Traduzir título e sinopse" com o custo à vista; subpasta "Títulos a traduzir"; idiomas de cada publicada.
+- Privacidade: o que fica guardado de um pedido de tradução.
+
 v2.31.1 — 29/12/2026
 - Títulos inteiros em "Minhas pregações públicas" e nas versões, com a situação numa coluna só dela (no celular, embaixo do título).
 - A ordenação da Biblioteca quebra em linhas no computador e no tablet. Nenhuma seta cobre um nome.
