@@ -1,9 +1,9 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.32.0';
+const VERSION = 'pregador-v2.32.1';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
-const SHELL = ['./', './index.html', './manifest.webmanifest', './manifest-en.webmanifest', './manifest-fr.webmanifest', './manifest-es.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './manifest-en.webmanifest', './manifest-fr.webmanifest', './manifest-es.webmanifest', './fonte-inter-latin.woff2', './fonte-inter-latin-ext.woff2', './fonte-cormorantgaramond-latin.woff2', './fonte-cormorantgaramond-latin-ext.woff2', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'no-cache' })).catch(() => null)))).then(() => self.skipWaiting()));
 });

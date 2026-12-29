@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.32.1 — 29/12/2026
+- Voz no púlpito do celular: a onda volta a aparecer, e no Android o microfone fica só com o reconhecimento de voz. Queda da voz é retomada
+  sozinha; depois de 10 segundos sem ouvir, um aviso com o motivo. Tocar no microfone âmbar diz o motivo e tenta de novo; segurar desliga.
+- Voz › Avançado › Painel de diagnóstico: as últimas 20 mudanças, com Copiar. Nunca guarda o que foi falado.
+- Instalar: botão no fim do tutorial, em Configurações e na página inicial, com o passo a passo de cada aparelho.
+- iPhone e iPad: o App diz onde a voz funciona, e o púlpito funciona inteiro sem ela. Tutorial com as limitações da Apple.
+- Situações: Buscar e Sugerir tema lado a lado. Quem sugere é avisado da resposta; "As minhas sugestões" no alto do formulário.
+- Primeira abertura mais rápida em internet fraca: as letras vêm no próprio App, sem esperar outro site.
+- Moderação: "Temas sugeridos" em Precisa de você, também no celular; na ficha, temas parecidos, passos e quantas pessoas pediram.
+
 v2.32.0 — 29/12/2026
 - Tradução só para quem pede. A Biblioteca não mostra nada sobre tradução: no menu ⋮ da pregação aberta, "Ler em outro idioma" traz o
   original, os idiomas prontos e, nos que faltam, "Pedir" (com ou sem conta). Quando fica pronta, um aviso dentro do App.
