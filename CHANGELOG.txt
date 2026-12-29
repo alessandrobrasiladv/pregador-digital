@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.31.0 — 29/12/2026
+- Idioma do App à vista: no computador e no tablet, um botão no alto da página inicial mostra a língua em uso e abre a lista. No celular,
+  é a primeira linha de Configurações. Ao trocar, o App reabre na mesma página, aba e posição.
+- Primeira abertura: se nenhuma língua do aparelho existe no App, ele pergunta uma vez qual usar.
+- Administrador: a Moderação abre no Panorama, com o quadro "Precisa de você". As abas ficam sempre na mesma ordem.
+
 v2.30.0 — 29/12/2026
 - Situações: qualquer pessoa com conta pode sugerir um tema. "As minhas sugestões" mostra cada etapa.
 - Temas novos do App entram em Situações, com esboço curto, esboço completo e perguntas para célula ou estudo. "Usar este esboço"
