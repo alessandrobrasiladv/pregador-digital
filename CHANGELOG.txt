@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.28.3 — 28/12/2026
+- Estatísticas: só o App aberto no endereço publicado conta. Teste, endereço local e robô não entram nos números.
+- Administrador: aviso de conta nova no celular (Moderação, Avisos, "Conta nova") e número de contas novas no botão de
+  Configurações e na linha da Moderação. O aviso traz só o nome; tocar nele abre Panorama, Contas.
+- Nenhuma janela que o App abre sozinho aparece no púlpito, no editor ou por cima de uma pregação aberta. Fora deles, só com a
+  pessoa parada, e uma por abertura do App. O que não coube fica para a próxima vez.
+- Lista de pregações: no celular, o nome da lista aparece inteiro; se faltar espaço, a contagem desce para a linha de baixo.
+- Buscas: exemplo mais curto onde o campo é estreito.
+- Textos que apareciam cortados no celular (nome do grupo no cartão, Contas, lista de Bíblias, barra Instalar) agora cabem.
+
 v2.28.2 — 28/12/2026
 - Cabeçalho igual em todas as páginas: seta, logo e nome da página. O logo leva à página principal, com as mesmas proteções da
   seta (texto não salvo, pregação em andamento). Nenhum nome de página fica cortado.
