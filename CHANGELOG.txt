@@ -5,6 +5,16 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.29.0 — 28/12/2026
+- Biblioteca: a pregação aparece no idioma do App, com acesso ao original. Os versículos vêm da Bíblia de cada idioma.
+- Biblioteca: data de publicação e da última revisão, com o que mudou. O autor revisa e envia pelo botão "Enviar revisão"; até a
+  aprovação, a versão anterior continua no ar.
+- Pregação em idioma que o App ainda não tem: pode ser marcada como "Outro idioma" e guarda o idioma verdadeiro.
+- Aparelho novo em idioma que o App não tem: o App abre no idioma mais provável do país. Quem já usa não muda.
+- Administrador, no computador: ler em português antes de decidir, preparar os idiomas com o custo à vista, conferência
+  automática de referências e versículos, e "Traduzir publicadas".
+- Termos (item 4) e Privacidade: tradução das pregações públicas. A privada nunca é enviada.
+
 v2.28.3 — 28/12/2026
 - Estatísticas: só o App aberto no endereço publicado conta. Teste, endereço local e robô não entram nos números.
 - Administrador: aviso de conta nova no celular (Moderação, Avisos, "Conta nova") e número de contas novas no botão de
