@@ -1,5 +1,5 @@
 /* Service worker — O Pregador Digital */
-const VERSION = 'pregador-v2.29.1';
+const VERSION = 'pregador-v2.30.0';
 const FONTS = 'pregador-fontes'; // as fontes ficam de uma versão para a outra (sem elas a página esperaria a internet para desenhar)
 const READY = 'pregador-pronto'; // recado do App: a versão nova já foi baixada (vale uma vez, por 30 s)
 const FONT_HOST = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
@@ -17,9 +17,9 @@ self.addEventListener('activate', e => {
   }).then(() => self.clients.claim()));
 });
 // avisos do administrador (Web Push): chegam em português; com o App em outra língua, as frases fixas são trocadas aqui
-const AVISOS = { en: [['Nova pregação para aprovar', 'New sermon awaiting approval'], ['Edição para aprovar', 'Edit awaiting approval'], ['Caso grave na Moderação', 'Serious case in Moderation'], ['Pregação bloqueada, aguardando a sua decisão.', 'Sermon blocked, awaiting your decision.'], ['Bíblia baixada', 'Bible downloaded'], ['Nova instalação', 'New installation'], [' — Um Pregador', ' — A Preacher']],
-  fr: [['Nova pregação para aprovar', 'Nouvelle prédication à approuver'], ['Edição para aprovar', 'Modification à approuver'], ['Caso grave na Moderação', 'Cas grave dans la Modération'], ['Pregação bloqueada, aguardando a sua decisão.', 'Prédication bloquée, en attente de votre décision.'], ['Bíblia baixada', 'Bible téléchargée'], ['Nova instalação', 'Nouvelle installation'], [' — Um Pregador', ' — Un Prédicateur']],
-  es: [['Nova pregação para aprovar', 'Nueva prédica por aprobar'], ['Edição para aprovar', 'Edición por aprobar'], ['Caso grave na Moderação', 'Caso grave en la Moderación'], ['Pregação bloqueada, aguardando a sua decisão.', 'Prédica bloqueada, en espera de su decisión.'], ['Bíblia baixada', 'Biblia descargada'], ['Nova instalação', 'Nueva instalación'], [' — Um Pregador', ' — Un Predicador']] };
+const AVISOS = { en: [['Novo tema sugerido', 'New suggested theme'], ['Nova pregação para aprovar', 'New sermon awaiting approval'], ['Edição para aprovar', 'Edit awaiting approval'], ['Caso grave na Moderação', 'Serious case in Moderation'], ['Pregação bloqueada, aguardando a sua decisão.', 'Sermon blocked, awaiting your decision.'], ['Bíblia baixada', 'Bible downloaded'], ['Nova instalação', 'New installation'], [' — Um Pregador', ' — A Preacher']],
+  fr: [['Novo tema sugerido', 'Nouveau thème suggéré'], ['Nova pregação para aprovar', 'Nouvelle prédication à approuver'], ['Edição para aprovar', 'Modification à approuver'], ['Caso grave na Moderação', 'Cas grave dans la Modération'], ['Pregação bloqueada, aguardando a sua decisão.', 'Prédication bloquée, en attente de votre décision.'], ['Bíblia baixada', 'Bible téléchargée'], ['Nova instalação', 'Nouvelle installation'], [' — Um Pregador', ' — Un Prédicateur']],
+  es: [['Novo tema sugerido', 'Nuevo tema sugerido'], ['Nova pregação para aprovar', 'Nueva prédica por aprobar'], ['Edição para aprovar', 'Edición por aprobar'], ['Caso grave na Moderação', 'Caso grave en la Moderación'], ['Pregação bloqueada, aguardando a sua decisão.', 'Prédica bloqueada, en espera de su decisión.'], ['Bíblia baixada', 'Biblia descargada'], ['Nova instalação', 'Nueva instalación'], [' — Um Pregador', ' — Un Predicador']] };
 const NOMES = { en: "The Digital Preacher", fr: "Le Prédicateur Numérique", es: "El Predicador Digital" };
 const nomeDoApp = async () => { try { const m = await (await caches.open(READY)).match('./lingua'); return (m && NOMES[await m.text()]) || 'O Pregador Digital'; } catch { return 'O Pregador Digital'; } };
 const avisoNaLingua = async t => { try { const m = await (await caches.open(READY)).match('./lingua'), l = m ? AVISOS[await m.text()] : null; return l ? l.reduce((s, [a, b]) => s.replace(a, b), t) : t; } catch { return t; } };

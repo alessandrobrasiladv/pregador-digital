@@ -5,6 +5,29 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.30.0 — 29/12/2026
+- Situações: qualquer pessoa com conta pode sugerir um tema. "As minhas sugestões" mostra cada etapa.
+- Temas novos do App entram em Situações, com esboço curto, esboço completo e perguntas para célula ou estudo. "Usar este esboço"
+  cria uma cópia privada, com os versículos da Bíblia do Pregador. Depois de baixados, funcionam sem internet.
+- Notificações: "As minhas sugestões" e "Temas novos" (desligado por padrão).
+- Administrador, no computador: pasta Temas (sugestões, temas do App e doutrina). "Desenvolver" só funciona depois de a doutrina
+  ser aprovada no App.
+- Estudos, Bíblia: as versões baixadas ficam sempre à vista. As diferenças aparecem dos dois lados, com legenda, e o título da coluna
+  faz dela a referência.
+- Situações: "Ler o capítulo" e "Comparar" abrem com a passagem marcada e uma faixa para voltar ao tema, com a passagem anterior
+  e a próxima. Na volta, a última aberta e as já consultadas ficam marcadas. O "voltar" do navegador e do celular também leva a ela.
+- Tablet deitado e computador: a faixa ao lado (grupos ou Central) pode ser recolhida, pelo botão no alto dela ou por Ctrl+B no
+  computador. O conteúdo usa o espaço, e a escolha fica neste aparelho.
+- Biblioteca, ranking e versões: a última pregação aberta fica marcada.
+- O navegador não traduz mais o App por conta própria: versículos, pregações e assinaturas aparecem como foram escritos.
+- Configurações: tocar de novo no item aberto do menu recolhe os subitens, no nome ou na seta.
+- Central do computador: páginas em ordem de prioridade, todas com a mesma altura e sempre no mesmo lugar.
+- Quem Somos em quatro abas (Quem Somos, Tutorial, Pública × privada e Nos seus aparelhos), com os passos em blocos que abrem e fecham.
+- Minhas pregações públicas: mostra as que estão na Biblioteca e não estão no aparelho, para trazer ou retirar. A pregação excluída em
+  outro aparelho, ou deixada de fora de uma cópia restaurada, também sai da Biblioteca, com aviso antes.
+- Administrador: "Publicadas" mostra só o que falta fazer, o Panorama leva à lista e o lote de tradução tem caixa em cada pregação.
+- Termos e Privacidade: item "Sugestões de temas". A janela de aceite dos Termos ganha o link "Ver a Privacidade".
+
 v2.29.1 — 29/12/2026
 - Bíblias: as 21 versões sempre à vista, agrupadas por idioma, no computador, no tablet e no celular. O idioma do App vem primeiro.
 - As baixadas têm o selo "Baixada" e fundo creme; as outras mostram o tamanho e o botão Baixar. Nada muda de lugar ao baixar ou remover.
