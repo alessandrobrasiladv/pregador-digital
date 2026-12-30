@@ -5,6 +5,22 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.32.2 — 29/12/2026
+- Editor: os botões de estrutura agem só na linha tocada ou na primeira linha vazia à vista. Nunca copiam texto nem escrevem fora da vista.
+  Rótulo vazio sai sozinho ao deixar o Editor; linhas que sobraram de antes podem ser removidas, com a lista à vista.
+- A mesma barra de cima em todas as páginas, também no Editor. A versão aparece ao lado do nome, e o toque mostra as novidades.
+- Celular: o logo fica sempre no mesmo ponto, a seta de voltar vem depois dele, e Configurações fica só na barra de baixo.
+- Biblioteca no celular: a conta é um botão redondo, com o sinal de conectado ou de pendência.
+- Estudos: as Bíblias baixadas em quadros, com "Baixar" sempre à vista. Siglas mais curtas e nome completo ao segurar.
+- Comparar: cabeçalho em uma linha, e as diferenças num pontilhado discreto.
+- Moderação: os idiomas começam recolhidos, cada um em uma linha.
+- Moderação: as sugestões ganharam filtros com a quantidade de cada idioma e categoria, sem espaço vazio.
+- Parecer do Claude: o preço aparece no botão, e a pregação editada depois do Verde não conta mais como pendência.
+- A cópia do aparelho igual à publicada não pede mais Enviar revisão.
+- Bíblias: o download que falha tenta de novo sozinho; se não conseguir, aparece "Não baixou" e "Tentar de novo".
+- Estudos sem Bíblia: um cartão com as versões sugeridas, já marcadas, e o tamanho de cada uma. No púlpito, "Baixar depois do culto".
+- Instalar: a faixa volta em cada abertura até o App ser instalado; o X fecha só naquela abertura.
+
 v2.32.1 — 29/12/2026
 - Voz no púlpito do celular: a onda volta a aparecer, e no Android o microfone fica só com o reconhecimento de voz. Queda da voz é retomada
   sozinha; depois de 10 segundos sem ouvir, um aviso com o motivo. Tocar no microfone âmbar diz o motivo e tenta de novo; segurar desliga.
