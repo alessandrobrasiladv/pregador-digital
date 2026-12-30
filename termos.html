@@ -14,7 +14,9 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
   h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:2rem;margin:0 0 4px;color:var(--gold)}
   h2{font-size:1.08rem;margin:28px 0 6px}
-  p,li{color:var(--ink)} ul{padding-left:20px}
+  p,li{color:var(--ink);text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 2 3} ul{padding-left:20px}
+  p::after,li::after{content:"";display:inline-block}
+  a,.nh{-webkit-hyphens:manual;hyphens:manual} .nh{overflow-wrap:anywhere}
   .mut{color:var(--mut);font-size:.92rem}
   a{color:var(--gold)}
   .box{border-left:3px solid var(--gold);padding:8px 14px;background:rgba(201,154,27,.08);border-radius:6px}
@@ -25,30 +27,30 @@
 <main>
 <div class="card">
 <h1>Termos de Uso</h1>
-<p class="mut">O Pregador Digital · atualizados em 29 de dezembro de 2026</p>
+<p class="mut">O <span class="nh">Pregador</span> <span class="nh">Digital</span> · atualizados em 29 de dezembro de 2026</p>
 
 <div class="box"><p><b>Em resumo:</b> o app é gratuito e de distribuição gratuita: é proibido vendê-lo ou cobrar por ele. Você é dono das suas pregações. Ao tornar uma pregação pública, você permite que ela apareça na Biblioteca com a sua assinatura e que outros Pregadores a usem e acrescentem conteúdo. A versão modificada passa a levar a assinatura de quem modificou e faz remissão à pregação original. Conteúdo incompatível pode ser removido.</p></div>
 
 <h2>1. Aceitação</h2>
-<p>Ao usar O Pregador Digital, mantido por Alessandro Brasil, você concorda com estes Termos e com a <a href="privacidade.html">Política de Privacidade</a>.</p>
+<p>Ao usar O <span class="nh">Pregador</span> <span class="nh">Digital</span>, mantido por Alessandro Brasil, você concorda com estes Termos e com a <a href="privacidade.html">Política de Privacidade</a>.</p>
 
 <h2>2. O serviço</h2>
-<p>O app ajuda o Pregador no púlpito: acompanha a fala, exibe a pregação, consulta Bíblias e, se você quiser, usa inteligência artificial. O uso é gratuito. Recursos podem ser alterados, suspensos ou encerrados a qualquer tempo.</p>
+<p>O app ajuda o <span class="nh">Pregador</span> no púlpito: acompanha a fala, exibe a pregação, consulta Bíblias e, se você quiser, usa inteligência artificial. O uso é gratuito. Recursos podem ser alterados, suspensos ou encerrados a qualquer tempo.</p>
 
 <h2>3. Distribuição gratuita — venda proibida</h2>
-<p>O Pregador Digital é distribuído exclusivamente de forma gratuita. <b>É terminantemente proibido vender, revender, alugar, licenciar, cobrar pelo acesso ou comercializar o app de qualquer forma</b>, no todo ou em parte — incluindo cópias, versões modificadas, pacotes ou serviços que o contenham, em lojas de aplicativos, sites ou qualquer outro meio — sem autorização escrita do autor. A gratuidade não transfere nenhum direito sobre o app, seu nome, sua marca ou seu código. Se alguém cobrou de você por este app, você foi enganado: o endereço oficial e gratuito é <a href="https://alessandrobrasiladv.github.io/pregador-digital/">alessandrobrasiladv.github.io/pregador-digital</a>.</p>
+<p>O <span class="nh">Pregador</span> <span class="nh">Digital</span> é distribuído exclusivamente de forma gratuita. <b>É terminantemente proibido vender, revender, alugar, licenciar, cobrar pelo acesso ou comercializar o app de qualquer forma</b>, no todo ou em parte — incluindo cópias, versões modificadas, pacotes ou serviços que o contenham, em lojas de aplicativos, sites ou qualquer outro meio — sem autorização escrita do autor. A gratuidade não transfere nenhum direito sobre o app, seu nome, sua marca ou seu código. Se alguém cobrou de você por este app, você foi enganado: o endereço oficial e gratuito é <a href="https://alessandrobrasiladv.github.io/pregador-digital/">alessandrobrasiladv.github.io/pregador-digital</a>.</p>
 
 <h2>4. Suas pregações</h2>
 <ul>
   <li>As pregações continuam sendo suas. Você é responsável pelo que escreve e publica e declara ter o direito de usar o conteúdo enviado.</li>
   <li>Ao marcar uma pregação como <b>pública</b>, você concede, sem custo e sem exclusividade, permissão para exibi-la na Biblioteca do app com a sua assinatura e para que outros Pregadores a leiam, a usem em suas pregações e acrescentem conteúdo a ela.</li>
-  <li>Quando um Pregador acrescenta conteúdo a uma pregação pública, a nova versão passa a levar <b>a assinatura e o nome desse Pregador</b>, para diferenciá-la da original, e <b>faz remissão à pregação original</b>, indicando o título e a assinatura de quem a publicou. A sua versão continua com a sua assinatura.</li>
+  <li>Quando um <span class="nh">Pregador</span> acrescenta conteúdo a uma pregação pública, a nova versão passa a levar <b>a assinatura e o nome desse <span class="nh">Pregador</span></b>, para diferenciá-la da original, e <b>faz remissão à pregação original</b>, indicando o título e a assinatura de quem a publicou. A sua versão continua com a sua assinatura.</li>
   <li>Você pode tornar a pregação privada ou excluí-la quando quiser. Isso a retira da Biblioteca, mas não alcança cópias que outros Pregadores já tenham feito.</li>
   <li>Ao tornar uma pregação pública, você também autoriza, sem custo, a sua tradução para outros idiomas e a publicação das traduções na Biblioteca, com a sua assinatura e acesso ao original. Se você a tornar privada ou a excluir, as traduções também saem da Biblioteca.</li>
 </ul>
 
 <h2>5. Conteúdo não permitido</h2>
-<p>Não é permitido publicar conteúdo que ofenda, discrimine, incite violência, seja sexual, viole direitos autorais ou de terceiros, exponha dados pessoais de outras pessoas ou seja ilegal. <b>São proibidas na Biblioteca:</b> autopromoção; venda de produtos, cursos ou serviços e pedidos de pagamento; exploração da fé (voto, oferta ou dinheiro em troca de bênção ou cura); ofensa e discurso de ódio; difamação; promoção de crime; e campanha política. Falar de pecado, de juízo ou de crimes narrados na Bíblia, e a crítica doutrinária respeitosa, não são infração. Pregações públicas só aparecem na Biblioteca depois da aprovação do administrador. Edições de uma pregação já aprovada também passam pela aprovação; enquanto isso, a versão aprovada continua disponível. A identificação do Pregador (nome, igreja, cidade, cargo e contatos) fica na assinatura: repetida no texto, ela não é infração, mas é retirada na organização da pregação. O administrador pode classificar (tema, ocasião, livro bíblico e resumo), recusar ou remover pregações. Três denúncias tiram a pregação do ar até a revisão.</p>
+<p>Não é permitido publicar conteúdo que ofenda, discrimine, incite violência, seja sexual, viole direitos autorais ou de terceiros, exponha dados pessoais de outras pessoas ou seja ilegal. <b>São proibidas na Biblioteca:</b> autopromoção; venda de produtos, cursos ou serviços e pedidos de pagamento; exploração da fé (voto, oferta ou dinheiro em troca de bênção ou cura); ofensa e discurso de ódio; difamação; promoção de crime; e campanha política. Falar de pecado, de juízo ou de crimes narrados na Bíblia, e a crítica doutrinária respeitosa, não são infração. Pregações públicas só aparecem na Biblioteca depois da aprovação do administrador. Edições de uma pregação já aprovada também passam pela aprovação; enquanto isso, a versão aprovada continua disponível. A identificação do <span class="nh">Pregador</span> (nome, igreja, cidade, cargo e contatos) fica na assinatura: repetida no texto, ela não é infração, mas é retirada na organização da pregação. O administrador pode classificar (tema, ocasião, livro bíblico e resumo), recusar ou remover pregações. Três denúncias tiram a pregação do ar até a revisão.</p>
 <p><b>Infração grave leva à suspensão ou à exclusão da conta.</b> A decisão é sempre do administrador, nunca automática. Conta suspensa não publica, não edita pregações públicas nem reage, e as suas pregações saem da Biblioteca até a reativação. Na exclusão, o perfil e as pregações públicas são apagados e o e-mail não pode criar outra conta. O autor vê o motivo ao abrir o App e pode pedir revisão pelo e-mail <a href="mailto:alessandrobrasiladv@gmail.com">alessandrobrasiladv@gmail.com</a>.</p>
 
 <h2>6. Textos bíblicos e conteúdo de terceiros</h2>
@@ -68,7 +70,7 @@
 </div>
 <footer><a href="./">Voltar para O Pregador Digital</a></footer>
 <h2>11. Sugestões de temas</h2>
-<p>Ao enviar uma sugestão de tema, você declara que o texto é seu ou que pode usá-lo e cede ao O Pregador Digital, mantido por Alessandro Brasil, de forma gratuita, total e definitiva, para todos os países, os direitos patrimoniais sobre o texto enviado. A cessão permite usar, editar, resumir, traduzir, juntar a outros temas, desenvolver, publicar e distribuir no App, em formato digital, impresso ou de áudio. O tema desenvolvido pertence ao App, que responde pelo conteúdo publicado e pode alterá-lo ou retirá-lo. A cessão só vale se a sugestão for aceita; a não aceita é apagada conforme a Política de Privacidade. Os direitos morais do autor sobre o texto original permanecem, como determina a lei. A sugestão não gera pagamento nem obriga a publicação. Se você autorizar, o seu título e o seu nome aparecem no tema como crédito pela sugestão. O crédito não indica autoria do texto desenvolvido, e você pode retirá-lo quando quiser.</p>
+<p>Ao enviar uma sugestão de tema, você declara que o texto é seu ou que pode usá-lo e cede ao O <span class="nh">Pregador</span> <span class="nh">Digital</span>, mantido por Alessandro Brasil, de forma gratuita, total e definitiva, para todos os países, os direitos patrimoniais sobre o texto enviado. A cessão permite usar, editar, resumir, traduzir, juntar a outros temas, desenvolver, publicar e distribuir no App, em formato digital, impresso ou de áudio. O tema desenvolvido pertence ao App, que responde pelo conteúdo publicado e pode alterá-lo ou retirá-lo. A cessão só vale se a sugestão for aceita; a não aceita é apagada conforme a Política de Privacidade. Os direitos morais do autor sobre o texto original permanecem, como determina a lei. A sugestão não gera pagamento nem obriga a publicação. Se você autorizar, o seu título e o seu nome aparecem no tema como crédito pela sugestão. O crédito não indica autoria do texto desenvolvido, e você pode retirá-lo quando quiser.</p>
 </main>
 </body>
 </html>

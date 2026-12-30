@@ -5,6 +5,12 @@ Numeração: MAIOR.MENOR.CORREÇÃO
   MENOR    novas funções, compatível com os dados existentes
   CORREÇÃO ajustes e correções, sem função nova
 
+v2.32.3 — 30/12/2026
+- Texto justificado em todo o App, com divisão de palavras: pregações, Estudos, Biblioteca, tutoriais, Configurações, avisos, impressão e páginas de termos e privacidade.
+- Títulos, nomes, botões e textos centralizados continuam como estavam. Referência bíblica, sigla, endereço e o nome do App não se dividem.
+- Editor: justificado só na tela. O texto salvo, copiado e exportado continua igual, sem hífen a mais.
+- Púlpito e Ensaio: justificado quando a letra em uso deixa pelo menos 30 letras por linha; com letra maior, fica à esquerda.
+
 v2.32.2 — 29/12/2026
 - Editor: os botões de estrutura agem só na linha tocada ou na primeira linha vazia à vista. Nunca copiam texto nem escrevem fora da vista.
   Rótulo vazio sai sozinho ao deixar o Editor; linhas que sobraram de antes podem ser removidas, com a lista à vista.

@@ -14,7 +14,9 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
   h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:2rem;margin:0 0 4px;color:var(--gold)}
   h2{font-size:1.08rem;margin:28px 0 6px}
-  p,li{color:var(--ink)} ul{padding-left:20px}
+  p,li{color:var(--ink);text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 2 3} ul{padding-left:20px}
+  p::after,li::after{content:"";display:inline-block}
+  a,.nh{-webkit-hyphens:manual;hyphens:manual} .nh{overflow-wrap:anywhere}
   .mut{color:var(--mut);font-size:.92rem}
   a{color:var(--gold)}
   .box{border-left:3px solid var(--gold);padding:8px 14px;background:rgba(201,154,27,.08);border-radius:6px}
@@ -25,12 +27,12 @@
 <main>
 <div class="card">
 <h1>Política de Privacidade</h1>
-<p class="mut">O Pregador Digital · atualizada em 29 de dezembro de 2026</p>
+<p class="mut">O <span class="nh">Pregador</span> <span class="nh">Digital</span> · atualizada em 29 de dezembro de 2026</p>
 
 <div class="box"><p><b>Em resumo:</b> as suas pregações, configurações e chaves ficam no seu aparelho. Elas só saem dele quando você aciona um recurso que precise disso: inteligência artificial, sincronização entre aparelhos ou publicação na Biblioteca pública. O App também registra estatísticas de uso, sem nome nem e-mail, descritas no item 5. Não vendemos dados.</p></div>
 
 <h2>1. Quem é o responsável</h2>
-<p>O Pregador Digital é um aplicativo gratuito mantido por <b>Alessandro Brasil</b>, controlador dos dados tratados nos termos da Lei nº 13.709/2018 (LGPD). Contato: <a href="mailto:alessandrobrasiladv@gmail.com">alessandrobrasiladv@gmail.com</a>.</p>
+<p>O <span class="nh">Pregador</span> <span class="nh">Digital</span> é um aplicativo gratuito mantido por <b>Alessandro Brasil</b>, controlador dos dados tratados nos termos da Lei nº 13.709/2018 (LGPD). Contato: <a href="mailto:alessandrobrasiladv@gmail.com">alessandrobrasiladv@gmail.com</a>.</p>
 
 <h2>2. O que fica só no seu aparelho</h2>
 <p>Pregações, anotações, configurações, Bíblias baixadas e as chaves de IA e de sincronização ficam guardadas no navegador do seu aparelho. Nós não recebemos esses dados, salvo se você ligar a sincronização pela conta Google (item 3). Se você apagar os dados do navegador ou desinstalar o app, eles somem do aparelho; por isso o app oferece cópia de segurança. Para não misturar contas, o aparelho também guarda qual foi a última conta Google usada nele; ao sair da conta, você pode apagar as pregações desse aparelho.</p>
@@ -51,7 +53,7 @@
   <li><b>Assinatura pública:</b> nome (obrigatório) e, se você preencher, título, frase, ministério, igreja e cidade/estado. Ela aparece junto das pregações que você publicar e das versões que você criar acrescentando conteúdo a pregações de outros Pregadores. Quando alguém criar uma versão a partir de uma pregação sua, ela fará remissão à original com o título e a sua assinatura.</li>
   <li><b>Pregações públicas:</b> o texto como foi enviado e a versão organizada. Ficam visíveis a todos depois da aprovação do administrador.</li>
   <li><b>Visitas (ranking):</b> ao abrir uma pregação da Biblioteca, o servidor registra a visita com o mesmo número aleatório do aparelho usado nas estatísticas, para contar uma visita por aparelho por dia. O ranking mostra só o total de visitas de cada pregação, nunca quem visitou.</li>
-  <li><b>Reações:</b> quando você reage a uma pregação, guardamos que a sua conta reagiu, qual das 8 reações escolheu e a data, para cada pessoa ter uma só por pregação. O Pregador e os outros usuários veem apenas o total de cada reação, nunca quem reagiu. Tocar em outra troca a reação; tocar de novo na mesma desfaz e apaga esse registro. Os agradecimentos anteriores contam como “Gostei”.</li>
+  <li><b>Reações:</b> quando você reage a uma pregação, guardamos que a sua conta reagiu, qual das 8 reações escolheu e a data, para cada pessoa ter uma só por pregação. O <span class="nh">Pregador</span> e os outros usuários veem apenas o total de cada reação, nunca quem reagiu. Tocar em outra troca a reação; tocar de novo na mesma desfaz e apaga esse registro. Os agradecimentos anteriores contam como “Gostei”.</li>
   <li><b>Moderação:</b> toda pregação pública passa pela aprovação do administrador antes de aparecer. Um filtro automático sinaliza palavras impróprias, links, telefones, redes sociais, e-mails, chaves PIX, valores e palavras de venda. Para organizar o texto, conferir se ele respeita os Termos de Uso e sugerir tema, ocasião, livro e resumo, o administrador pode usar inteligência artificial (Google Gemini ou Anthropic Claude); a decisão é sempre dele. Nesse caso, o título e o texto da pregação são enviados a esse provedor, sob os termos dele. Para revisar e traduzir, o título, o resumo e o texto das pregações enviadas à Biblioteca vão para a Anthropic Claude; pregação privada, nunca. Guardamos as traduções, a data de cada revisão e o seu aceite dos Termos (data e versão). Ao pedir uma tradução, guardamos a pregação, o idioma, a data e o código do aparelho; nem nome nem e-mail. Guardamos o parecer dessa conferência, que só o administrador vê, as denúncias recebidas e o histórico das decisões de moderação.</li>
   <li><b>Sugestões de temas:</b> guardamos o tema, a categoria, a justificativa, as frases, as referências, a data e a versão dos Termos aceita, ligados à sua conta. Só você e o administrador leem. A sugestão pode ser enviada à Anthropic Claude, sem o seu nome nem a sua conta. A sugestão não aceita e a justificativa são apagadas 12 meses depois da decisão. Você pode retirar a sugestão enquanto ela não for aceita; excluir a conta apaga as sugestões e o crédito, e o tema publicado fica. O seu nome só aparece com a sua autorização.</li>
   <li><b>Casos graves:</b> quando uma pregação é tratada como infração grave, guardamos à parte um registro com o texto, a data, a categoria, o motivo, o nome e o e-mail do autor, as denúncias recebidas e quem decidiu. Só o administrador tem acesso. Se a conta for excluída, esse registro e o bloqueio do e-mail continuam guardados.</li>
